@@ -1,0 +1,20 @@
+{
+  "normal_corpus_samples": 2000,
+  "benchmark_normal_samples": 100,
+  "benchmark_anomalous_samples": 100,
+  "anomalies_by_type": {
+    "eval_backdoor": 50,
+    "hardcoded_secret": 50
+  },
+  "cross_validation": "5-fold StratifiedGroupKFold; paired clean/mutated samples remain in the same fold",
+  "threshold_calibration": "99th percentile of a separate normal-only calibration subset within each training fold",
+  "source_text_exported": false,
+  "scope_note": "Controlled injected security changes with exact AST-feature parity; not a real-world vulnerability benchmark.",
+  "source_repositories": [
+    "django/django",
+    "scikit-learn/scikit-learn",
+    "pallets/flask",
+    "psf/requests",
+    "pytest-dev/pytest"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "training_samples": 2000,
+  "normal_samples": 2000,
+  "anomalous_samples": 0,
+  "evaluation": "Training-only; no security classification metrics are computed.",
+  "benchmark": "Run app/benchmark_security_anomalies.py for controlled injected-case baselines.",
+  "notes": "The normal corpus contains no labeled anomalies. Structural-outlier results are not evidence of security detection."
+}

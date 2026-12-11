@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="760" viewBox="0 0 1500 760" role="img" aria-labelledby="title description">
+  <title id="title">Comparison of prior anomaly-detection work and this benchmark</title>
+  <desc id="description">A three-column comparison distinguishing study-specific prior results, structural baselines tested on feature-preserving injected examples, and the hybrid detector with explicit security signatures.</desc>
+  <rect width="1500" height="760" fill="#f4f6f8"/>
+  <text x="750" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#18212b">Comparison of evaluation scope</text>
+  <text x="750" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#536170">Method comparison is informative; accuracy values from different studies are not a shared leaderboard</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="55" y="125" width="440" height="545" rx="8" fill="#ffffff" stroke="#bbc5d0" stroke-width="2"/>
+    <rect x="55" y="125" width="440" height="84" rx="8" fill="#475569"/>
+    <text x="275" y="161" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Prior anomaly-detection studies</text>
+    <text x="275" y="188" text-anchor="middle" font-size="14" fill="#e8edf2">Study-specific evidence</text>
+
+    <text x="86" y="252" font-size="15" font-weight="700" fill="#344252">DATA AND PROTOCOL</text>
+    <text x="86" y="280" font-size="17" fill="#18212b">Dataset, labels, split, and features</text>
+    <text x="86" y="305" font-size="17" fill="#18212b">vary by publication.</text>
+    <line x1="86" y1="335" x2="464" y2="335" stroke="#d9dfe5"/>
+
+    <text x="86" y="374" font-size="15" font-weight="700" fill="#344252">METHODS</text>
+    <text x="86" y="402" font-size="17" fill="#18212b">Examples include Isolation Forest</text>
+    <text x="86" y="427" font-size="17" fill="#18212b">and representation-based variants.</text>
+    <line x1="86" y1="457" x2="464" y2="457" stroke="#d9dfe5"/>
+
+    <text x="86" y="496" font-size="15" font-weight="700" fill="#344252">COMPARABILITY</text>
+    <text x="86" y="524" font-size="17" fill="#18212b">Reported headline accuracies are</text>
+    <text x="86" y="549" font-size="17" fill="#18212b">not reproduced as a ranking here:</text>
+    <text x="86" y="574" font-size="17" fill="#18212b">protocols and data are not shared.</text>
+    <rect x="86" y="608" width="378" height="36" rx="4" fill="#fff1d6"/>
+    <text x="275" y="632" text-anchor="middle" font-size="14" font-weight="700" fill="#78510b">Do not compare percentages directly</text>
+
+    <rect x="530" y="125" width="440" height="545" rx="8" fill="#ffffff" stroke="#75a9cf" stroke-width="2"/>
+    <rect x="530" y="125" width="440" height="84" rx="8" fill="#347eaf"/>
+    <text x="750" y="161" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Structural baselines</text>
+    <text x="750" y="188" text-anchor="middle" font-size="14" fill="#e8f4fc">This study · controlled paired benchmark</text>
+
+    <text x="561" y="252" font-size="15" font-weight="700" fill="#344252">INPUT</text>
+    <text x="561" y="280" font-size="17" fill="#18212b">16 Python AST-count features.</text>
+    <text x="561" y="305" font-size="17" fill="#18212b">Clean/injected pairs are identical.</text>
+    <line x1="561" y1="335" x2="939" y2="335" stroke="#d9dfe5"/>
+
+    <text x="561" y="374" font-size="15" font-weight="700" fill="#344252">MODELS</text>
+    <text x="561" y="402" font-size="17" fill="#18212b">Isolation Forest · Autoencoder</text>
+    <text x="561" y="427" font-size="17" fill="#18212b">One-Class SVM · Local Outlier Factor</text>
+    <line x1="561" y1="457" x2="939" y2="457" stroke="#d9dfe5"/>
+
+    <text x="561" y="496" font-size="15" font-weight="700" fill="#344252">RESULT</text>
+    <text x="561" y="524" font-size="17" fill="#18212b">ROC-AUC = 0.50 for each.</text>
+    <text x="561" y="549" font-size="17" fill="#18212b">Expected: the feature vectors</text>
+    <text x="561" y="574" font-size="17" fill="#18212b">contain no signal for these edits.</text>
+    <rect x="561" y="608" width="378" height="36" rx="4" fill="#e7f2f9"/>
+    <text x="750" y="632" text-anchor="middle" font-size="14" font-weight="700" fill="#20577d">Structural counts alone do not detect them</text>
+
+    <rect x="1005" y="125" width="440" height="545" rx="8" fill="#ffffff" stroke="#75ad83" stroke-width="2"/>
+    <rect x="1005" y="125" width="440" height="84" rx="8" fill="#3f8754"/>
+    <text x="1225" y="161" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Hybrid detector</text>
+    <text x="1225" y="188" text-anchor="middle" font-size="14" fill="#eaf5ec">This study · same controlled benchmark</text>
+
+    <text x="1036" y="252" font-size="15" font-weight="700" fill="#344252">INPUT AND SIGNAL</text>
+    <text x="1036" y="280" font-size="17" fill="#18212b">AST-count model plus explicit</text>
+    <text x="1036" y="305" font-size="17" fill="#18212b">eval/credential security signatures.</text>
+    <line x1="1036" y1="335" x2="1414" y2="335" stroke="#d9dfe5"/>
+
+    <text x="1036" y="374" font-size="15" font-weight="700" fill="#344252">CONTROLLED-CASE RESULT</text>
+    <text x="1036" y="402" font-size="17" fill="#18212b">F1 = 0.925 +/- 0.062</text>
+    <text x="1036" y="427" font-size="17" fill="#18212b">ROC-AUC = 0.883 +/- 0.095</text>
+    <line x1="1036" y1="457" x2="1414" y2="457" stroke="#d9dfe5"/>
+
+    <text x="1036" y="496" font-size="15" font-weight="700" fill="#344252">INTERPRETATION</text>
+    <text x="1036" y="524" font-size="17" fill="#18212b">The result measures these two</text>
+    <text x="1036" y="549" font-size="17" fill="#18212b">signatures on injected examples;</text>
+    <text x="1036" y="574" font-size="17" fill="#18212b">it is not real-world validation.</text>
+    <rect x="1036" y="608" width="378" height="36" rx="4" fill="#e7f3e9"/>
+    <text x="1225" y="632" text-anchor="middle" font-size="14" font-weight="700" fill="#2e633e">Real vulnerable commits remain future work</text>
+  </g>
+
+  <text x="750" y="720" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#536170">Five-fold StratifiedGroupKFold · 100 clean and 100 injected cases · paired cases held in the same fold</text>
+</svg>

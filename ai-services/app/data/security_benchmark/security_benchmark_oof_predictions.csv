@@ -1,0 +1,1001 @@
+fold,sample_id,group_id,attack_type,model,true_label,prediction,anomaly_score
+1,pair-0000-normal,pair-0000,normal,Isolation Forest,0,0,-0.23393039451703823
+1,pair-0000-anomalous,pair-0000,eval_backdoor,Isolation Forest,1,0,-0.23393039451703823
+1,pair-0005-normal,pair-0005,normal,Isolation Forest,0,1,-0.021272049925252112
+1,pair-0005-anomalous,pair-0005,eval_backdoor,Isolation Forest,1,1,-0.021272049925252112
+1,pair-0010-normal,pair-0010,normal,Isolation Forest,0,0,-0.32772179891392356
+1,pair-0010-anomalous,pair-0010,eval_backdoor,Isolation Forest,1,0,-0.32772179891392356
+1,pair-0015-normal,pair-0015,normal,Isolation Forest,0,0,-0.19095038830130084
+1,pair-0015-anomalous,pair-0015,eval_backdoor,Isolation Forest,1,0,-0.19095038830130084
+1,pair-0020-normal,pair-0020,normal,Isolation Forest,0,0,-0.25828763470554783
+1,pair-0020-anomalous,pair-0020,eval_backdoor,Isolation Forest,1,0,-0.25828763470554783
+1,pair-0025-normal,pair-0025,normal,Isolation Forest,0,0,-0.19615702007517527
+1,pair-0025-anomalous,pair-0025,eval_backdoor,Isolation Forest,1,0,-0.19615702007517527
+1,pair-0030-normal,pair-0030,normal,Isolation Forest,0,0,-0.32838427267998965
+1,pair-0030-anomalous,pair-0030,eval_backdoor,Isolation Forest,1,0,-0.32838427267998965
+1,pair-0035-normal,pair-0035,normal,Isolation Forest,0,0,-0.2719131966083656
+1,pair-0035-anomalous,pair-0035,eval_backdoor,Isolation Forest,1,0,-0.2719131966083656
+1,pair-0040-normal,pair-0040,normal,Isolation Forest,0,0,-0.2954682439471273
+1,pair-0040-anomalous,pair-0040,eval_backdoor,Isolation Forest,1,0,-0.2954682439471273
+1,pair-0045-normal,pair-0045,normal,Isolation Forest,0,0,-0.32378897925300265
+1,pair-0045-anomalous,pair-0045,eval_backdoor,Isolation Forest,1,0,-0.32378897925300265
+1,pair-0050-normal,pair-0050,normal,Isolation Forest,0,0,-0.3194199230196274
+1,pair-0050-anomalous,pair-0050,hardcoded_secret,Isolation Forest,1,0,-0.3194199230196274
+1,pair-0055-normal,pair-0055,normal,Isolation Forest,0,0,-0.2872534664520838
+1,pair-0055-anomalous,pair-0055,hardcoded_secret,Isolation Forest,1,0,-0.2872534664520838
+1,pair-0060-normal,pair-0060,normal,Isolation Forest,0,0,-0.3238844704138488
+1,pair-0060-anomalous,pair-0060,hardcoded_secret,Isolation Forest,1,0,-0.3238844704138488
+1,pair-0065-normal,pair-0065,normal,Isolation Forest,0,0,-0.30638862080514456
+1,pair-0065-anomalous,pair-0065,hardcoded_secret,Isolation Forest,1,0,-0.30638862080514456
+1,pair-0070-normal,pair-0070,normal,Isolation Forest,0,0,-0.3215949687917672
+1,pair-0070-anomalous,pair-0070,hardcoded_secret,Isolation Forest,1,0,-0.3215949687917672
+1,pair-0075-normal,pair-0075,normal,Isolation Forest,0,0,-0.3169267494293286
+1,pair-0075-anomalous,pair-0075,hardcoded_secret,Isolation Forest,1,0,-0.3169267494293286
+1,pair-0080-normal,pair-0080,normal,Isolation Forest,0,0,-0.32279258882731104
+1,pair-0080-anomalous,pair-0080,hardcoded_secret,Isolation Forest,1,0,-0.32279258882731104
+1,pair-0085-normal,pair-0085,normal,Isolation Forest,0,0,-0.3243871330573862
+1,pair-0085-anomalous,pair-0085,hardcoded_secret,Isolation Forest,1,0,-0.3243871330573862
+1,pair-0090-normal,pair-0090,normal,Isolation Forest,0,0,-0.32223988195345005
+1,pair-0090-anomalous,pair-0090,hardcoded_secret,Isolation Forest,1,0,-0.32223988195345005
+1,pair-0095-normal,pair-0095,normal,Isolation Forest,0,0,-0.2954778776353941
+1,pair-0095-anomalous,pair-0095,hardcoded_secret,Isolation Forest,1,0,-0.2954778776353941
+1,pair-0000-normal,pair-0000,normal,Autoencoder,0,0,0.4628132184796782
+1,pair-0000-anomalous,pair-0000,eval_backdoor,Autoencoder,1,0,0.4628132184796782
+1,pair-0005-normal,pair-0005,normal,Autoencoder,0,1,3.2566613341892072
+1,pair-0005-anomalous,pair-0005,eval_backdoor,Autoencoder,1,1,3.2566613341892072
+1,pair-0010-normal,pair-0010,normal,Autoencoder,0,0,0.03671732261734534
+1,pair-0010-anomalous,pair-0010,eval_backdoor,Autoencoder,1,0,0.03671732261734534
+1,pair-0015-normal,pair-0015,normal,Autoencoder,0,0,0.2877614271635199
+1,pair-0015-anomalous,pair-0015,eval_backdoor,Autoencoder,1,0,0.2877614271635199
+1,pair-0020-normal,pair-0020,normal,Autoencoder,0,0,0.20241315620112765
+1,pair-0020-anomalous,pair-0020,eval_backdoor,Autoencoder,1,0,0.20241315620112765
+1,pair-0025-normal,pair-0025,normal,Autoencoder,0,0,0.4391699956536118
+1,pair-0025-anomalous,pair-0025,eval_backdoor,Autoencoder,1,0,0.4391699956536118
+1,pair-0030-normal,pair-0030,normal,Autoencoder,0,0,0.004615482084303558
+1,pair-0030-anomalous,pair-0030,eval_backdoor,Autoencoder,1,0,0.004615482084303558
+1,pair-0035-normal,pair-0035,normal,Autoencoder,0,0,0.2136408826259914
+1,pair-0035-anomalous,pair-0035,eval_backdoor,Autoencoder,1,0,0.2136408826259914
+1,pair-0040-normal,pair-0040,normal,Autoencoder,0,0,0.07230268528604313
+1,pair-0040-anomalous,pair-0040,eval_backdoor,Autoencoder,1,0,0.07230268528604313
+1,pair-0045-normal,pair-0045,normal,Autoencoder,0,0,0.03928107444291205
+1,pair-0045-anomalous,pair-0045,eval_backdoor,Autoencoder,1,0,0.03928107444291205
+1,pair-0050-normal,pair-0050,normal,Autoencoder,0,0,0.011778659691386445
+1,pair-0050-anomalous,pair-0050,hardcoded_secret,Autoencoder,1,0,0.011778659691386445
+1,pair-0055-normal,pair-0055,normal,Autoencoder,0,0,0.17123196409866853
+1,pair-0055-anomalous,pair-0055,hardcoded_secret,Autoencoder,1,0,0.17123196409866853
+1,pair-0060-normal,pair-0060,normal,Autoencoder,0,0,0.03385701077361954
+1,pair-0060-anomalous,pair-0060,hardcoded_secret,Autoencoder,1,0,0.03385701077361954
+1,pair-0065-normal,pair-0065,normal,Autoencoder,0,0,0.11578351960206165
+1,pair-0065-anomalous,pair-0065,hardcoded_secret,Autoencoder,1,0,0.11578351960206165
+1,pair-0070-normal,pair-0070,normal,Autoencoder,0,0,0.02793134992379174
+1,pair-0070-anomalous,pair-0070,hardcoded_secret,Autoencoder,1,0,0.02793134992379174
+1,pair-0075-normal,pair-0075,normal,Autoencoder,0,0,0.012792016678528244
+1,pair-0075-anomalous,pair-0075,hardcoded_secret,Autoencoder,1,0,0.012792016678528244
+1,pair-0080-normal,pair-0080,normal,Autoencoder,0,0,0.012755243907613912
+1,pair-0080-anomalous,pair-0080,hardcoded_secret,Autoencoder,1,0,0.012755243907613912
+1,pair-0085-normal,pair-0085,normal,Autoencoder,0,0,0.02595809581352746
+1,pair-0085-anomalous,pair-0085,hardcoded_secret,Autoencoder,1,0,0.02595809581352746
+1,pair-0090-normal,pair-0090,normal,Autoencoder,0,0,0.03999930145151143
+1,pair-0090-anomalous,pair-0090,hardcoded_secret,Autoencoder,1,0,0.03999930145151143
+1,pair-0095-normal,pair-0095,normal,Autoencoder,0,0,0.04480443507906634
+1,pair-0095-anomalous,pair-0095,hardcoded_secret,Autoencoder,1,0,0.04480443507906634
+1,pair-0000-normal,pair-0000,normal,One-Class SVM,0,0,-0.05063819024886412
+1,pair-0000-anomalous,pair-0000,eval_backdoor,One-Class SVM,1,0,-0.05063819024886412
+1,pair-0005-normal,pair-0005,normal,One-Class SVM,0,1,0.20360807024518884
+1,pair-0005-anomalous,pair-0005,eval_backdoor,One-Class SVM,1,1,0.20360807024518884
+1,pair-0010-normal,pair-0010,normal,One-Class SVM,0,0,-0.06074621362263194
+1,pair-0010-anomalous,pair-0010,eval_backdoor,One-Class SVM,1,0,-0.06074621362263194
+1,pair-0015-normal,pair-0015,normal,One-Class SVM,0,0,-0.009658660710701483
+1,pair-0015-anomalous,pair-0015,eval_backdoor,One-Class SVM,1,0,-0.009658660710701483
+1,pair-0020-normal,pair-0020,normal,One-Class SVM,0,0,-0.11662267486164485
+1,pair-0020-anomalous,pair-0020,eval_backdoor,One-Class SVM,1,0,-0.11662267486164485
+1,pair-0025-normal,pair-0025,normal,One-Class SVM,0,0,-0.029150002692829358
+1,pair-0025-anomalous,pair-0025,eval_backdoor,One-Class SVM,1,0,-0.029150002692829358
+1,pair-0030-normal,pair-0030,normal,One-Class SVM,0,0,-0.02952730647096885
+1,pair-0030-anomalous,pair-0030,eval_backdoor,One-Class SVM,1,0,-0.02952730647096885
+1,pair-0035-normal,pair-0035,normal,One-Class SVM,0,0,-0.10908786428939876
+1,pair-0035-anomalous,pair-0035,eval_backdoor,One-Class SVM,1,0,-0.10908786428939876
+1,pair-0040-normal,pair-0040,normal,One-Class SVM,0,0,-0.12009607153965823
+1,pair-0040-anomalous,pair-0040,eval_backdoor,One-Class SVM,1,0,-0.12009607153965823
+1,pair-0045-normal,pair-0045,normal,One-Class SVM,0,0,-0.07746735672378557
+1,pair-0045-anomalous,pair-0045,eval_backdoor,One-Class SVM,1,0,-0.07746735672378557
+1,pair-0050-normal,pair-0050,normal,One-Class SVM,0,0,-0.09307734592461969
+1,pair-0050-anomalous,pair-0050,hardcoded_secret,One-Class SVM,1,0,-0.09307734592461969
+1,pair-0055-normal,pair-0055,normal,One-Class SVM,0,0,-0.07039806746268079
+1,pair-0055-anomalous,pair-0055,hardcoded_secret,One-Class SVM,1,0,-0.07039806746268079
+1,pair-0060-normal,pair-0060,normal,One-Class SVM,0,0,-0.05995245844738872
+1,pair-0060-anomalous,pair-0060,hardcoded_secret,One-Class SVM,1,0,-0.05995245844738872
+1,pair-0065-normal,pair-0065,normal,One-Class SVM,0,0,-0.05832747290894902
+1,pair-0065-anomalous,pair-0065,hardcoded_secret,One-Class SVM,1,0,-0.05832747290894902
+1,pair-0070-normal,pair-0070,normal,One-Class SVM,0,0,-0.07948430777989163
+1,pair-0070-anomalous,pair-0070,hardcoded_secret,One-Class SVM,1,0,-0.07948430777989163
+1,pair-0075-normal,pair-0075,normal,One-Class SVM,0,0,-0.09958464027062675
+1,pair-0075-anomalous,pair-0075,hardcoded_secret,One-Class SVM,1,0,-0.09958464027062675
+1,pair-0080-normal,pair-0080,normal,One-Class SVM,0,0,-0.08534139070746904
+1,pair-0080-anomalous,pair-0080,hardcoded_secret,One-Class SVM,1,0,-0.08534139070746904
+1,pair-0085-normal,pair-0085,normal,One-Class SVM,0,0,-0.05562947997016798
+1,pair-0085-anomalous,pair-0085,hardcoded_secret,One-Class SVM,1,0,-0.05562947997016798
+1,pair-0090-normal,pair-0090,normal,One-Class SVM,0,0,-0.04664366769995271
+1,pair-0090-anomalous,pair-0090,hardcoded_secret,One-Class SVM,1,0,-0.04664366769995271
+1,pair-0095-normal,pair-0095,normal,One-Class SVM,0,0,-0.10806089838376892
+1,pair-0095-anomalous,pair-0095,hardcoded_secret,One-Class SVM,1,0,-0.10806089838376892
+1,pair-0000-normal,pair-0000,normal,Local Outlier Factor,0,0,-4.128119720920446
+1,pair-0000-anomalous,pair-0000,eval_backdoor,Local Outlier Factor,1,0,-4.128119720920446
+1,pair-0005-normal,pair-0005,normal,Local Outlier Factor,0,0,-3.5302601085125005
+1,pair-0005-anomalous,pair-0005,eval_backdoor,Local Outlier Factor,1,0,-3.5302601085125005
+1,pair-0010-normal,pair-0010,normal,Local Outlier Factor,0,0,-4.386951904194245
+1,pair-0010-anomalous,pair-0010,eval_backdoor,Local Outlier Factor,1,0,-4.386951904194245
+1,pair-0015-normal,pair-0015,normal,Local Outlier Factor,0,0,-3.3311262919633164
+1,pair-0015-anomalous,pair-0015,eval_backdoor,Local Outlier Factor,1,0,-3.3311262919633164
+1,pair-0020-normal,pair-0020,normal,Local Outlier Factor,0,0,-4.153423268518383
+1,pair-0020-anomalous,pair-0020,eval_backdoor,Local Outlier Factor,1,0,-4.153423268518383
+1,pair-0025-normal,pair-0025,normal,Local Outlier Factor,0,0,-4.247882818926003
+1,pair-0025-anomalous,pair-0025,eval_backdoor,Local Outlier Factor,1,0,-4.247882818926003
+1,pair-0030-normal,pair-0030,normal,Local Outlier Factor,0,0,-2.5956261536213883
+1,pair-0030-anomalous,pair-0030,eval_backdoor,Local Outlier Factor,1,0,-2.5956261536213883
+1,pair-0035-normal,pair-0035,normal,Local Outlier Factor,0,0,-3.866990042958366
+1,pair-0035-anomalous,pair-0035,eval_backdoor,Local Outlier Factor,1,0,-3.866990042958366
+1,pair-0040-normal,pair-0040,normal,Local Outlier Factor,0,0,-4.252129726839044
+1,pair-0040-anomalous,pair-0040,eval_backdoor,Local Outlier Factor,1,0,-4.252129726839044
+1,pair-0045-normal,pair-0045,normal,Local Outlier Factor,0,0,-4.058305012714903
+1,pair-0045-anomalous,pair-0045,eval_backdoor,Local Outlier Factor,1,0,-4.058305012714903
+1,pair-0050-normal,pair-0050,normal,Local Outlier Factor,0,0,-4.380132428353009
+1,pair-0050-anomalous,pair-0050,hardcoded_secret,Local Outlier Factor,1,0,-4.380132428353009
+1,pair-0055-normal,pair-0055,normal,Local Outlier Factor,0,0,-2.1769321405609268
+1,pair-0055-anomalous,pair-0055,hardcoded_secret,Local Outlier Factor,1,0,-2.1769321405609268
+1,pair-0060-normal,pair-0060,normal,Local Outlier Factor,0,0,-4.379975328151516
+1,pair-0060-anomalous,pair-0060,hardcoded_secret,Local Outlier Factor,1,0,-4.379975328151516
+1,pair-0065-normal,pair-0065,normal,Local Outlier Factor,0,0,-4.063550858264037
+1,pair-0065-anomalous,pair-0065,hardcoded_secret,Local Outlier Factor,1,0,-4.063550858264037
+1,pair-0070-normal,pair-0070,normal,Local Outlier Factor,0,0,-4.368336486430682
+1,pair-0070-anomalous,pair-0070,hardcoded_secret,Local Outlier Factor,1,0,-4.368336486430682
+1,pair-0075-normal,pair-0075,normal,Local Outlier Factor,0,0,-4.30801578562366
+1,pair-0075-anomalous,pair-0075,hardcoded_secret,Local Outlier Factor,1,0,-4.30801578562366
+1,pair-0080-normal,pair-0080,normal,Local Outlier Factor,0,0,-4.439662556234846
+1,pair-0080-anomalous,pair-0080,hardcoded_secret,Local Outlier Factor,1,0,-4.439662556234846
+1,pair-0085-normal,pair-0085,normal,Local Outlier Factor,0,0,-4.472037828266363
+1,pair-0085-anomalous,pair-0085,hardcoded_secret,Local Outlier Factor,1,0,-4.472037828266363
+1,pair-0090-normal,pair-0090,normal,Local Outlier Factor,0,0,-4.484678181470443
+1,pair-0090-anomalous,pair-0090,hardcoded_secret,Local Outlier Factor,1,0,-4.484678181470443
+1,pair-0095-normal,pair-0095,normal,Local Outlier Factor,0,0,-3.9837660803176034
+1,pair-0095-anomalous,pair-0095,hardcoded_secret,Local Outlier Factor,1,0,-3.9837660803176034
+1,pair-0000-normal,pair-0000,normal,Hybrid,0,1,0.65
+1,pair-0000-anomalous,pair-0000,eval_backdoor,Hybrid,1,1,0.75
+1,pair-0005-normal,pair-0005,normal,Hybrid,0,1,0.9063400838790061
+1,pair-0005-anomalous,pair-0005,eval_backdoor,Hybrid,1,1,0.9063400838790061
+1,pair-0010-normal,pair-0010,normal,Hybrid,0,0,0.06659263940002791
+1,pair-0010-anomalous,pair-0010,eval_backdoor,Hybrid,1,1,0.65
+1,pair-0015-normal,pair-0015,normal,Hybrid,0,0,0.43911221859574656
+1,pair-0015-anomalous,pair-0015,eval_backdoor,Hybrid,1,1,0.65
+1,pair-0020-normal,pair-0020,normal,Hybrid,0,0,0.25939394283307055
+1,pair-0020-anomalous,pair-0020,eval_backdoor,Hybrid,1,1,0.65
+1,pair-0025-normal,pair-0025,normal,Hybrid,0,0,0.4319222875391955
+1,pair-0025-anomalous,pair-0025,eval_backdoor,Hybrid,1,1,0.65
+1,pair-0030-normal,pair-0030,normal,Hybrid,0,0,0.06268523214031388
+1,pair-0030-anomalous,pair-0030,eval_backdoor,Hybrid,1,1,0.65
+1,pair-0035-normal,pair-0035,normal,Hybrid,0,0,0.22436822997977393
+1,pair-0035-anomalous,pair-0035,eval_backdoor,Hybrid,1,1,0.65
+1,pair-0040-normal,pair-0040,normal,Hybrid,0,0,0.15417962253154344
+1,pair-0040-anomalous,pair-0040,eval_backdoor,Hybrid,1,1,0.65
+1,pair-0045-normal,pair-0045,normal,Hybrid,0,0,0.07717834024469869
+1,pair-0045-anomalous,pair-0045,eval_backdoor,Hybrid,1,1,0.65
+1,pair-0050-normal,pair-0050,normal,Hybrid,0,0,0.08695000418409479
+1,pair-0050-anomalous,pair-0050,hardcoded_secret,Hybrid,1,1,0.65
+1,pair-0055-normal,pair-0055,normal,Hybrid,0,0,0.18174248893300315
+1,pair-0055-anomalous,pair-0055,hardcoded_secret,Hybrid,1,1,0.65
+1,pair-0060-normal,pair-0060,normal,Hybrid,0,0,0.07656635986054239
+1,pair-0060-anomalous,pair-0060,hardcoded_secret,Hybrid,1,1,0.65
+1,pair-0065-normal,pair-0065,normal,Hybrid,0,0,0.12806532456764327
+1,pair-0065-anomalous,pair-0065,hardcoded_secret,Hybrid,1,1,0.65
+1,pair-0070-normal,pair-0070,normal,Hybrid,0,0,0.08224155546145673
+1,pair-0070-anomalous,pair-0070,hardcoded_secret,Hybrid,1,1,0.65
+1,pair-0075-normal,pair-0075,normal,Hybrid,0,0,0.09363069433362162
+1,pair-0075-anomalous,pair-0075,hardcoded_secret,Hybrid,1,0,0.09363069433362162
+1,pair-0080-normal,pair-0080,normal,Hybrid,0,0,0.07806603808151116
+1,pair-0080-anomalous,pair-0080,hardcoded_secret,Hybrid,1,1,0.65
+1,pair-0085-normal,pair-0085,normal,Hybrid,0,0,0.07471106248757278
+1,pair-0085-anomalous,pair-0085,hardcoded_secret,Hybrid,1,1,0.65
+1,pair-0090-normal,pair-0090,normal,Hybrid,0,0,0.08132767179955716
+1,pair-0090-anomalous,pair-0090,hardcoded_secret,Hybrid,1,0,0.08132767179955716
+1,pair-0095-normal,pair-0095,normal,Hybrid,0,0,0.1524819106245992
+1,pair-0095-anomalous,pair-0095,hardcoded_secret,Hybrid,1,0,0.1524819106245992
+2,pair-0001-normal,pair-0001,normal,Isolation Forest,0,0,-0.33193345960234183
+2,pair-0001-anomalous,pair-0001,eval_backdoor,Isolation Forest,1,0,-0.33193345960234183
+2,pair-0006-normal,pair-0006,normal,Isolation Forest,0,0,-0.10424444154209134
+2,pair-0006-anomalous,pair-0006,eval_backdoor,Isolation Forest,1,0,-0.10424444154209134
+2,pair-0011-normal,pair-0011,normal,Isolation Forest,0,0,-0.3266421310147949
+2,pair-0011-anomalous,pair-0011,eval_backdoor,Isolation Forest,1,0,-0.3266421310147949
+2,pair-0017-normal,pair-0017,normal,Isolation Forest,0,1,0.018301951349355194
+2,pair-0017-anomalous,pair-0017,eval_backdoor,Isolation Forest,1,1,0.018301951349355194
+2,pair-0022-normal,pair-0022,normal,Isolation Forest,0,0,-0.2683630585877943
+2,pair-0022-anomalous,pair-0022,eval_backdoor,Isolation Forest,1,0,-0.2683630585877943
+2,pair-0026-normal,pair-0026,normal,Isolation Forest,0,0,-0.2997335720166923
+2,pair-0026-anomalous,pair-0026,eval_backdoor,Isolation Forest,1,0,-0.2997335720166923
+2,pair-0032-normal,pair-0032,normal,Isolation Forest,0,0,-0.26087765100122834
+2,pair-0032-anomalous,pair-0032,eval_backdoor,Isolation Forest,1,0,-0.26087765100122834
+2,pair-0036-normal,pair-0036,normal,Isolation Forest,0,0,-0.31957573362723835
+2,pair-0036-anomalous,pair-0036,eval_backdoor,Isolation Forest,1,0,-0.31957573362723835
+2,pair-0042-normal,pair-0042,normal,Isolation Forest,0,0,-0.17343396426062413
+2,pair-0042-anomalous,pair-0042,eval_backdoor,Isolation Forest,1,0,-0.17343396426062413
+2,pair-0047-normal,pair-0047,normal,Isolation Forest,0,0,-0.09752568246164117
+2,pair-0047-anomalous,pair-0047,eval_backdoor,Isolation Forest,1,0,-0.09752568246164117
+2,pair-0051-normal,pair-0051,normal,Isolation Forest,0,0,-0.28300452376428753
+2,pair-0051-anomalous,pair-0051,hardcoded_secret,Isolation Forest,1,0,-0.28300452376428753
+2,pair-0056-normal,pair-0056,normal,Isolation Forest,0,0,-0.3206818603575047
+2,pair-0056-anomalous,pair-0056,hardcoded_secret,Isolation Forest,1,0,-0.3206818603575047
+2,pair-0062-normal,pair-0062,normal,Isolation Forest,0,0,-0.23441303412274767
+2,pair-0062-anomalous,pair-0062,hardcoded_secret,Isolation Forest,1,0,-0.23441303412274767
+2,pair-0067-normal,pair-0067,normal,Isolation Forest,0,0,-0.33048839018815923
+2,pair-0067-anomalous,pair-0067,hardcoded_secret,Isolation Forest,1,0,-0.33048839018815923
+2,pair-0071-normal,pair-0071,normal,Isolation Forest,0,0,-0.2652427264314417
+2,pair-0071-anomalous,pair-0071,hardcoded_secret,Isolation Forest,1,0,-0.2652427264314417
+2,pair-0077-normal,pair-0077,normal,Isolation Forest,0,0,-0.31749383471803666
+2,pair-0077-anomalous,pair-0077,hardcoded_secret,Isolation Forest,1,0,-0.31749383471803666
+2,pair-0082-normal,pair-0082,normal,Isolation Forest,0,0,-0.28329679901280885
+2,pair-0082-anomalous,pair-0082,hardcoded_secret,Isolation Forest,1,0,-0.28329679901280885
+2,pair-0086-normal,pair-0086,normal,Isolation Forest,0,0,-0.22743393134110662
+2,pair-0086-anomalous,pair-0086,hardcoded_secret,Isolation Forest,1,0,-0.22743393134110662
+2,pair-0092-normal,pair-0092,normal,Isolation Forest,0,0,-0.3126317526638632
+2,pair-0092-anomalous,pair-0092,hardcoded_secret,Isolation Forest,1,0,-0.3126317526638632
+2,pair-0097-normal,pair-0097,normal,Isolation Forest,0,0,-0.32446480597314725
+2,pair-0097-anomalous,pair-0097,hardcoded_secret,Isolation Forest,1,0,-0.32446480597314725
+2,pair-0001-normal,pair-0001,normal,Autoencoder,0,0,0.005064698197609775
+2,pair-0001-anomalous,pair-0001,eval_backdoor,Autoencoder,1,0,0.005064698197609775
+2,pair-0006-normal,pair-0006,normal,Autoencoder,0,0,0.3474850343763466
+2,pair-0006-anomalous,pair-0006,eval_backdoor,Autoencoder,1,0,0.3474850343763466
+2,pair-0011-normal,pair-0011,normal,Autoencoder,0,0,0.006211342197602007
+2,pair-0011-anomalous,pair-0011,eval_backdoor,Autoencoder,1,0,0.006211342197602007
+2,pair-0017-normal,pair-0017,normal,Autoencoder,0,0,3.1267917384705672
+2,pair-0017-anomalous,pair-0017,eval_backdoor,Autoencoder,1,0,3.1267917384705672
+2,pair-0022-normal,pair-0022,normal,Autoencoder,0,0,0.21030244807918594
+2,pair-0022-anomalous,pair-0022,eval_backdoor,Autoencoder,1,0,0.21030244807918594
+2,pair-0026-normal,pair-0026,normal,Autoencoder,0,0,0.07750348016253647
+2,pair-0026-anomalous,pair-0026,eval_backdoor,Autoencoder,1,0,0.07750348016253647
+2,pair-0032-normal,pair-0032,normal,Autoencoder,0,0,0.18137152429274167
+2,pair-0032-anomalous,pair-0032,eval_backdoor,Autoencoder,1,0,0.18137152429274167
+2,pair-0036-normal,pair-0036,normal,Autoencoder,0,0,0.031405142625417035
+2,pair-0036-anomalous,pair-0036,eval_backdoor,Autoencoder,1,0,0.031405142625417035
+2,pair-0042-normal,pair-0042,normal,Autoencoder,0,0,0.5665008023627682
+2,pair-0042-anomalous,pair-0042,eval_backdoor,Autoencoder,1,0,0.5665008023627682
+2,pair-0047-normal,pair-0047,normal,Autoencoder,0,0,1.9120968433674703
+2,pair-0047-anomalous,pair-0047,eval_backdoor,Autoencoder,1,0,1.9120968433674703
+2,pair-0051-normal,pair-0051,normal,Autoencoder,0,0,0.026566014148473052
+2,pair-0051-anomalous,pair-0051,hardcoded_secret,Autoencoder,1,0,0.026566014148473052
+2,pair-0056-normal,pair-0056,normal,Autoencoder,0,0,0.011138171190477272
+2,pair-0056-anomalous,pair-0056,hardcoded_secret,Autoencoder,1,0,0.011138171190477272
+2,pair-0062-normal,pair-0062,normal,Autoencoder,0,0,0.20117375120368336
+2,pair-0062-anomalous,pair-0062,hardcoded_secret,Autoencoder,1,0,0.20117375120368336
+2,pair-0067-normal,pair-0067,normal,Autoencoder,0,0,0.004188450739400206
+2,pair-0067-anomalous,pair-0067,hardcoded_secret,Autoencoder,1,0,0.004188450739400206
+2,pair-0071-normal,pair-0071,normal,Autoencoder,0,0,0.10273574170503116
+2,pair-0071-anomalous,pair-0071,hardcoded_secret,Autoencoder,1,0,0.10273574170503116
+2,pair-0077-normal,pair-0077,normal,Autoencoder,0,0,0.010828890628324091
+2,pair-0077-anomalous,pair-0077,hardcoded_secret,Autoencoder,1,0,0.010828890628324091
+2,pair-0082-normal,pair-0082,normal,Autoencoder,0,0,0.033322996023974386
+2,pair-0082-anomalous,pair-0082,hardcoded_secret,Autoencoder,1,0,0.033322996023974386
+2,pair-0086-normal,pair-0086,normal,Autoencoder,0,0,0.17099203832183657
+2,pair-0086-anomalous,pair-0086,hardcoded_secret,Autoencoder,1,0,0.17099203832183657
+2,pair-0092-normal,pair-0092,normal,Autoencoder,0,0,0.03365739433979985
+2,pair-0092-anomalous,pair-0092,hardcoded_secret,Autoencoder,1,0,0.03365739433979985
+2,pair-0097-normal,pair-0097,normal,Autoencoder,0,0,0.011494712011025102
+2,pair-0097-anomalous,pair-0097,hardcoded_secret,Autoencoder,1,0,0.011494712011025102
+2,pair-0001-normal,pair-0001,normal,One-Class SVM,0,0,-0.0878853255432363
+2,pair-0001-anomalous,pair-0001,eval_backdoor,One-Class SVM,1,0,-0.0878853255432363
+2,pair-0006-normal,pair-0006,normal,One-Class SVM,0,0,0.029845761206067717
+2,pair-0006-anomalous,pair-0006,eval_backdoor,One-Class SVM,1,0,0.029845761206067717
+2,pair-0011-normal,pair-0011,normal,One-Class SVM,0,0,-0.0939436885969282
+2,pair-0011-anomalous,pair-0011,eval_backdoor,One-Class SVM,1,0,-0.0939436885969282
+2,pair-0017-normal,pair-0017,normal,One-Class SVM,0,1,0.24804850502206932
+2,pair-0017-anomalous,pair-0017,eval_backdoor,One-Class SVM,1,1,0.24804850502206932
+2,pair-0022-normal,pair-0022,normal,One-Class SVM,0,0,-0.08305133932610187
+2,pair-0022-anomalous,pair-0022,eval_backdoor,One-Class SVM,1,0,-0.08305133932610187
+2,pair-0026-normal,pair-0026,normal,One-Class SVM,0,0,-0.10636795139843574
+2,pair-0026-anomalous,pair-0026,eval_backdoor,One-Class SVM,1,0,-0.10636795139843574
+2,pair-0032-normal,pair-0032,normal,One-Class SVM,0,0,-0.020847364227609022
+2,pair-0032-anomalous,pair-0032,eval_backdoor,One-Class SVM,1,0,-0.020847364227609022
+2,pair-0036-normal,pair-0036,normal,One-Class SVM,0,0,-0.1077063633042229
+2,pair-0036-anomalous,pair-0036,eval_backdoor,One-Class SVM,1,0,-0.1077063633042229
+2,pair-0042-normal,pair-0042,normal,One-Class SVM,0,0,0.004922998301502224
+2,pair-0042-anomalous,pair-0042,eval_backdoor,One-Class SVM,1,0,0.004922998301502224
+2,pair-0047-normal,pair-0047,normal,One-Class SVM,0,0,0.08360742061081125
+2,pair-0047-anomalous,pair-0047,eval_backdoor,One-Class SVM,1,0,0.08360742061081125
+2,pair-0051-normal,pair-0051,normal,One-Class SVM,0,0,-0.07124262051197483
+2,pair-0051-anomalous,pair-0051,hardcoded_secret,One-Class SVM,1,0,-0.07124262051197483
+2,pair-0056-normal,pair-0056,normal,One-Class SVM,0,0,-0.07703304596640409
+2,pair-0056-anomalous,pair-0056,hardcoded_secret,One-Class SVM,1,0,-0.07703304596640409
+2,pair-0062-normal,pair-0062,normal,One-Class SVM,0,0,-0.043637741897332605
+2,pair-0062-anomalous,pair-0062,hardcoded_secret,One-Class SVM,1,0,-0.043637741897332605
+2,pair-0067-normal,pair-0067,normal,One-Class SVM,0,0,-0.08758975903126637
+2,pair-0067-anomalous,pair-0067,hardcoded_secret,One-Class SVM,1,0,-0.08758975903126637
+2,pair-0071-normal,pair-0071,normal,One-Class SVM,0,0,-0.0966457109408897
+2,pair-0071-anomalous,pair-0071,hardcoded_secret,One-Class SVM,1,0,-0.0966457109408897
+2,pair-0077-normal,pair-0077,normal,One-Class SVM,0,0,-0.07354098284113025
+2,pair-0077-anomalous,pair-0077,hardcoded_secret,One-Class SVM,1,0,-0.07354098284113025
+2,pair-0082-normal,pair-0082,normal,One-Class SVM,0,0,-0.06325385510011011
+2,pair-0082-anomalous,pair-0082,hardcoded_secret,One-Class SVM,1,0,-0.06325385510011011
+2,pair-0086-normal,pair-0086,normal,One-Class SVM,0,0,-0.07439402361714675
+2,pair-0086-anomalous,pair-0086,hardcoded_secret,One-Class SVM,1,0,-0.07439402361714675
+2,pair-0092-normal,pair-0092,normal,One-Class SVM,0,0,-0.10789183231603933
+2,pair-0092-anomalous,pair-0092,hardcoded_secret,One-Class SVM,1,0,-0.10789183231603933
+2,pair-0097-normal,pair-0097,normal,One-Class SVM,0,0,-0.09397724443257949
+2,pair-0097-anomalous,pair-0097,hardcoded_secret,One-Class SVM,1,0,-0.09397724443257949
+2,pair-0001-normal,pair-0001,normal,Local Outlier Factor,0,0,-7.004974702594537
+2,pair-0001-anomalous,pair-0001,eval_backdoor,Local Outlier Factor,1,0,-7.004974702594537
+2,pair-0006-normal,pair-0006,normal,Local Outlier Factor,0,0,-6.4396713811880675
+2,pair-0006-anomalous,pair-0006,eval_backdoor,Local Outlier Factor,1,0,-6.4396713811880675
+2,pair-0011-normal,pair-0011,normal,Local Outlier Factor,0,0,-7.020684045079076
+2,pair-0011-anomalous,pair-0011,eval_backdoor,Local Outlier Factor,1,0,-7.020684045079076
+2,pair-0017-normal,pair-0017,normal,Local Outlier Factor,0,0,-6.8036987179938375
+2,pair-0017-anomalous,pair-0017,eval_backdoor,Local Outlier Factor,1,0,-6.8036987179938375
+2,pair-0022-normal,pair-0022,normal,Local Outlier Factor,0,0,-5.768603580323077
+2,pair-0022-anomalous,pair-0022,eval_backdoor,Local Outlier Factor,1,0,-5.768603580323077
+2,pair-0026-normal,pair-0026,normal,Local Outlier Factor,0,0,-6.5833246685980304
+2,pair-0026-anomalous,pair-0026,eval_backdoor,Local Outlier Factor,1,0,-6.5833246685980304
+2,pair-0032-normal,pair-0032,normal,Local Outlier Factor,0,0,-6.900537391060995
+2,pair-0032-anomalous,pair-0032,eval_backdoor,Local Outlier Factor,1,0,-6.900537391060995
+2,pair-0036-normal,pair-0036,normal,Local Outlier Factor,0,0,-6.7117039552846105
+2,pair-0036-anomalous,pair-0036,eval_backdoor,Local Outlier Factor,1,0,-6.7117039552846105
+2,pair-0042-normal,pair-0042,normal,Local Outlier Factor,0,0,-6.02061616935815
+2,pair-0042-anomalous,pair-0042,eval_backdoor,Local Outlier Factor,1,0,-6.02061616935815
+2,pair-0047-normal,pair-0047,normal,Local Outlier Factor,0,0,-6.51298963739818
+2,pair-0047-anomalous,pair-0047,eval_backdoor,Local Outlier Factor,1,0,-6.51298963739818
+2,pair-0051-normal,pair-0051,normal,Local Outlier Factor,0,0,-7.0100299407838165
+2,pair-0051-anomalous,pair-0051,hardcoded_secret,Local Outlier Factor,1,0,-7.0100299407838165
+2,pair-0056-normal,pair-0056,normal,Local Outlier Factor,0,0,-7.072624497112959
+2,pair-0056-anomalous,pair-0056,hardcoded_secret,Local Outlier Factor,1,0,-7.072624497112959
+2,pair-0062-normal,pair-0062,normal,Local Outlier Factor,0,0,-6.566415775556145
+2,pair-0062-anomalous,pair-0062,hardcoded_secret,Local Outlier Factor,1,0,-6.566415775556145
+2,pair-0067-normal,pair-0067,normal,Local Outlier Factor,0,0,-7.05911598409869
+2,pair-0067-anomalous,pair-0067,hardcoded_secret,Local Outlier Factor,1,0,-7.05911598409869
+2,pair-0071-normal,pair-0071,normal,Local Outlier Factor,0,0,-6.81399837464506
+2,pair-0071-anomalous,pair-0071,hardcoded_secret,Local Outlier Factor,1,0,-6.81399837464506
+2,pair-0077-normal,pair-0077,normal,Local Outlier Factor,0,0,-7.066912848619591
+2,pair-0077-anomalous,pair-0077,hardcoded_secret,Local Outlier Factor,1,0,-7.066912848619591
+2,pair-0082-normal,pair-0082,normal,Local Outlier Factor,0,0,-6.980578544211777
+2,pair-0082-anomalous,pair-0082,hardcoded_secret,Local Outlier Factor,1,0,-6.980578544211777
+2,pair-0086-normal,pair-0086,normal,Local Outlier Factor,0,0,-6.789617436481054
+2,pair-0086-anomalous,pair-0086,hardcoded_secret,Local Outlier Factor,1,0,-6.789617436481054
+2,pair-0092-normal,pair-0092,normal,Local Outlier Factor,0,0,-6.719141164346529
+2,pair-0092-anomalous,pair-0092,hardcoded_secret,Local Outlier Factor,1,0,-6.719141164346529
+2,pair-0097-normal,pair-0097,normal,Local Outlier Factor,0,0,-6.985414912328536
+2,pair-0097-anomalous,pair-0097,hardcoded_secret,Local Outlier Factor,1,0,-6.985414912328536
+2,pair-0001-normal,pair-0001,normal,Hybrid,0,0,0.0691722901115262
+2,pair-0001-anomalous,pair-0001,eval_backdoor,Hybrid,1,1,0.65
+2,pair-0006-normal,pair-0006,normal,Hybrid,0,0,0.6634085528128802
+2,pair-0006-anomalous,pair-0006,eval_backdoor,Hybrid,1,1,0.6634085528128802
+2,pair-0011-normal,pair-0011,normal,Hybrid,0,0,0.08291978447919292
+2,pair-0011-anomalous,pair-0011,eval_backdoor,Hybrid,1,1,0.65
+2,pair-0017-normal,pair-0017,normal,Hybrid,0,1,0.9792628484283326
+2,pair-0017-anomalous,pair-0017,eval_backdoor,Hybrid,1,1,0.9792628484283326
+2,pair-0022-normal,pair-0022,normal,Hybrid,0,0,0.2397425849336785
+2,pair-0022-anomalous,pair-0022,eval_backdoor,Hybrid,1,1,0.65
+2,pair-0026-normal,pair-0026,normal,Hybrid,0,0,0.1548873382622859
+2,pair-0026-anomalous,pair-0026,eval_backdoor,Hybrid,1,1,0.65
+2,pair-0032-normal,pair-0032,normal,Hybrid,0,0,0.2581783263974062
+2,pair-0032-anomalous,pair-0032,eval_backdoor,Hybrid,1,1,0.65
+2,pair-0036-normal,pair-0036,normal,Hybrid,0,0,0.10207251298656035
+2,pair-0036-anomalous,pair-0036,eval_backdoor,Hybrid,1,1,0.65
+2,pair-0042-normal,pair-0042,normal,Hybrid,0,0,0.49071518875482517
+2,pair-0042-anomalous,pair-0042,eval_backdoor,Hybrid,1,1,0.65
+2,pair-0047-normal,pair-0047,normal,Hybrid,0,0,0.6995201957484809
+2,pair-0047-anomalous,pair-0047,eval_backdoor,Hybrid,1,1,0.6995201957484809
+2,pair-0051-normal,pair-0051,normal,Hybrid,0,0,0.19657825690984723
+2,pair-0051-anomalous,pair-0051,hardcoded_secret,Hybrid,1,1,0.65
+2,pair-0056-normal,pair-0056,normal,Hybrid,0,0,0.09852642042558872
+2,pair-0056-anomalous,pair-0056,hardcoded_secret,Hybrid,1,1,0.65
+2,pair-0062-normal,pair-0062,normal,Hybrid,0,0,0.32679002019761216
+2,pair-0062-anomalous,pair-0062,hardcoded_secret,Hybrid,1,1,0.65
+2,pair-0067-normal,pair-0067,normal,Hybrid,0,0,0.0728856376013726
+2,pair-0067-anomalous,pair-0067,hardcoded_secret,Hybrid,1,1,0.65
+2,pair-0071-normal,pair-0071,normal,Hybrid,0,0,0.24471547381731937
+2,pair-0071-anomalous,pair-0071,hardcoded_secret,Hybrid,1,1,0.65
+2,pair-0077-normal,pair-0077,normal,Hybrid,0,0,0.10677338844449398
+2,pair-0077-anomalous,pair-0077,hardcoded_secret,Hybrid,1,0,0.10677338844449398
+2,pair-0082-normal,pair-0082,normal,Hybrid,0,0,0.19602500945267845
+2,pair-0082-anomalous,pair-0082,hardcoded_secret,Hybrid,1,0,0.19602500945267845
+2,pair-0086-normal,pair-0086,normal,Hybrid,0,0,0.34399317507564686
+2,pair-0086-anomalous,pair-0086,hardcoded_secret,Hybrid,1,1,0.65
+2,pair-0092-normal,pair-0092,normal,Hybrid,0,0,0.12011865042711103
+2,pair-0092-anomalous,pair-0092,hardcoded_secret,Hybrid,1,1,0.65
+2,pair-0097-normal,pair-0097,normal,Hybrid,0,0,0.0887403707163418
+2,pair-0097-anomalous,pair-0097,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0003-normal,pair-0003,normal,Isolation Forest,0,0,-0.19269334726804893
+3,pair-0003-anomalous,pair-0003,eval_backdoor,Isolation Forest,1,0,-0.19269334726804893
+3,pair-0008-normal,pair-0008,normal,Isolation Forest,0,0,-0.3101607863717867
+3,pair-0008-anomalous,pair-0008,eval_backdoor,Isolation Forest,1,0,-0.3101607863717867
+3,pair-0012-normal,pair-0012,normal,Isolation Forest,0,0,-0.32724056741867613
+3,pair-0012-anomalous,pair-0012,eval_backdoor,Isolation Forest,1,0,-0.32724056741867613
+3,pair-0018-normal,pair-0018,normal,Isolation Forest,0,0,-0.2662781053715693
+3,pair-0018-anomalous,pair-0018,eval_backdoor,Isolation Forest,1,0,-0.2662781053715693
+3,pair-0023-normal,pair-0023,normal,Isolation Forest,0,0,-0.28358547905870607
+3,pair-0023-anomalous,pair-0023,eval_backdoor,Isolation Forest,1,0,-0.28358547905870607
+3,pair-0027-normal,pair-0027,normal,Isolation Forest,0,0,-0.12761386987512713
+3,pair-0027-anomalous,pair-0027,eval_backdoor,Isolation Forest,1,0,-0.12761386987512713
+3,pair-0033-normal,pair-0033,normal,Isolation Forest,0,0,-0.2991781782447883
+3,pair-0033-anomalous,pair-0033,eval_backdoor,Isolation Forest,1,0,-0.2991781782447883
+3,pair-0038-normal,pair-0038,normal,Isolation Forest,0,0,-0.2935130766783212
+3,pair-0038-anomalous,pair-0038,eval_backdoor,Isolation Forest,1,0,-0.2935130766783212
+3,pair-0043-normal,pair-0043,normal,Isolation Forest,0,0,-0.14796643518037195
+3,pair-0043-anomalous,pair-0043,eval_backdoor,Isolation Forest,1,0,-0.14796643518037195
+3,pair-0048-normal,pair-0048,normal,Isolation Forest,0,0,-0.2680150256610501
+3,pair-0048-anomalous,pair-0048,eval_backdoor,Isolation Forest,1,0,-0.2680150256610501
+3,pair-0054-normal,pair-0054,normal,Isolation Forest,0,0,-0.3267124182263822
+3,pair-0054-anomalous,pair-0054,hardcoded_secret,Isolation Forest,1,0,-0.3267124182263822
+3,pair-0057-normal,pair-0057,normal,Isolation Forest,0,0,-0.27625219557174313
+3,pair-0057-anomalous,pair-0057,hardcoded_secret,Isolation Forest,1,0,-0.27625219557174313
+3,pair-0063-normal,pair-0063,normal,Isolation Forest,0,0,-0.24489529888150185
+3,pair-0063-anomalous,pair-0063,hardcoded_secret,Isolation Forest,1,0,-0.24489529888150185
+3,pair-0068-normal,pair-0068,normal,Isolation Forest,0,0,-0.32481897622917827
+3,pair-0068-anomalous,pair-0068,hardcoded_secret,Isolation Forest,1,0,-0.32481897622917827
+3,pair-0072-normal,pair-0072,normal,Isolation Forest,0,0,-0.1684620593604455
+3,pair-0072-anomalous,pair-0072,hardcoded_secret,Isolation Forest,1,0,-0.1684620593604455
+3,pair-0078-normal,pair-0078,normal,Isolation Forest,0,0,-0.31490036345059863
+3,pair-0078-anomalous,pair-0078,hardcoded_secret,Isolation Forest,1,0,-0.31490036345059863
+3,pair-0083-normal,pair-0083,normal,Isolation Forest,0,0,-0.20597987747593127
+3,pair-0083-anomalous,pair-0083,hardcoded_secret,Isolation Forest,1,0,-0.20597987747593127
+3,pair-0087-normal,pair-0087,normal,Isolation Forest,0,0,-0.30633248797105433
+3,pair-0087-anomalous,pair-0087,hardcoded_secret,Isolation Forest,1,0,-0.30633248797105433
+3,pair-0093-normal,pair-0093,normal,Isolation Forest,0,0,-0.2888789119578291
+3,pair-0093-anomalous,pair-0093,hardcoded_secret,Isolation Forest,1,0,-0.2888789119578291
+3,pair-0098-normal,pair-0098,normal,Isolation Forest,0,0,-0.31106847509620056
+3,pair-0098-anomalous,pair-0098,hardcoded_secret,Isolation Forest,1,0,-0.31106847509620056
+3,pair-0003-normal,pair-0003,normal,Autoencoder,0,0,0.16224109091186295
+3,pair-0003-anomalous,pair-0003,eval_backdoor,Autoencoder,1,0,0.16224109091186295
+3,pair-0008-normal,pair-0008,normal,Autoencoder,0,0,0.020558403155983476
+3,pair-0008-anomalous,pair-0008,eval_backdoor,Autoencoder,1,0,0.020558403155983476
+3,pair-0012-normal,pair-0012,normal,Autoencoder,0,0,0.0034422400004051725
+3,pair-0012-anomalous,pair-0012,eval_backdoor,Autoencoder,1,0,0.0034422400004051725
+3,pair-0018-normal,pair-0018,normal,Autoencoder,0,0,0.044645450565882205
+3,pair-0018-anomalous,pair-0018,eval_backdoor,Autoencoder,1,0,0.044645450565882205
+3,pair-0023-normal,pair-0023,normal,Autoencoder,0,0,0.09195778731234472
+3,pair-0023-anomalous,pair-0023,eval_backdoor,Autoencoder,1,0,0.09195778731234472
+3,pair-0027-normal,pair-0027,normal,Autoencoder,0,0,1.0514603105194014
+3,pair-0027-anomalous,pair-0027,eval_backdoor,Autoencoder,1,0,1.0514603105194014
+3,pair-0033-normal,pair-0033,normal,Autoencoder,0,0,0.07451054960199675
+3,pair-0033-anomalous,pair-0033,eval_backdoor,Autoencoder,1,0,0.07451054960199675
+3,pair-0038-normal,pair-0038,normal,Autoencoder,0,0,0.021554871708167566
+3,pair-0038-anomalous,pair-0038,eval_backdoor,Autoencoder,1,0,0.021554871708167566
+3,pair-0043-normal,pair-0043,normal,Autoencoder,0,0,0.2767560775080875
+3,pair-0043-anomalous,pair-0043,eval_backdoor,Autoencoder,1,0,0.2767560775080875
+3,pair-0048-normal,pair-0048,normal,Autoencoder,0,0,0.23478134312189358
+3,pair-0048-anomalous,pair-0048,eval_backdoor,Autoencoder,1,0,0.23478134312189358
+3,pair-0054-normal,pair-0054,normal,Autoencoder,0,0,0.01073766370711498
+3,pair-0054-anomalous,pair-0054,hardcoded_secret,Autoencoder,1,0,0.01073766370711498
+3,pair-0057-normal,pair-0057,normal,Autoencoder,0,0,0.016088320145934313
+3,pair-0057-anomalous,pair-0057,hardcoded_secret,Autoencoder,1,0,0.016088320145934313
+3,pair-0063-normal,pair-0063,normal,Autoencoder,0,0,0.07763240653590006
+3,pair-0063-anomalous,pair-0063,hardcoded_secret,Autoencoder,1,0,0.07763240653590006
+3,pair-0068-normal,pair-0068,normal,Autoencoder,0,0,0.019692967522534043
+3,pair-0068-anomalous,pair-0068,hardcoded_secret,Autoencoder,1,0,0.019692967522534043
+3,pair-0072-normal,pair-0072,normal,Autoencoder,0,0,0.4707500702221491
+3,pair-0072-anomalous,pair-0072,hardcoded_secret,Autoencoder,1,0,0.4707500702221491
+3,pair-0078-normal,pair-0078,normal,Autoencoder,0,0,0.007861866406569704
+3,pair-0078-anomalous,pair-0078,hardcoded_secret,Autoencoder,1,0,0.007861866406569704
+3,pair-0083-normal,pair-0083,normal,Autoencoder,0,0,0.03719746609562586
+3,pair-0083-anomalous,pair-0083,hardcoded_secret,Autoencoder,1,0,0.03719746609562586
+3,pair-0087-normal,pair-0087,normal,Autoencoder,0,0,0.013078291028866526
+3,pair-0087-anomalous,pair-0087,hardcoded_secret,Autoencoder,1,0,0.013078291028866526
+3,pair-0093-normal,pair-0093,normal,Autoencoder,0,0,0.017733438129545438
+3,pair-0093-anomalous,pair-0093,hardcoded_secret,Autoencoder,1,0,0.017733438129545438
+3,pair-0098-normal,pair-0098,normal,Autoencoder,0,0,0.018170133405914182
+3,pair-0098-anomalous,pair-0098,hardcoded_secret,Autoencoder,1,0,0.018170133405914182
+3,pair-0003-normal,pair-0003,normal,One-Class SVM,0,0,-0.14035822978842027
+3,pair-0003-anomalous,pair-0003,eval_backdoor,One-Class SVM,1,0,-0.14035822978842027
+3,pair-0008-normal,pair-0008,normal,One-Class SVM,0,0,-0.1016054022485855
+3,pair-0008-anomalous,pair-0008,eval_backdoor,One-Class SVM,1,0,-0.1016054022485855
+3,pair-0012-normal,pair-0012,normal,One-Class SVM,0,0,-0.056517768043839234
+3,pair-0012-anomalous,pair-0012,eval_backdoor,One-Class SVM,1,0,-0.056517768043839234
+3,pair-0018-normal,pair-0018,normal,One-Class SVM,0,0,-0.11513652964325305
+3,pair-0018-anomalous,pair-0018,eval_backdoor,One-Class SVM,1,0,-0.11513652964325305
+3,pair-0023-normal,pair-0023,normal,One-Class SVM,0,0,-0.12733840878805142
+3,pair-0023-anomalous,pair-0023,eval_backdoor,One-Class SVM,1,0,-0.12733840878805142
+3,pair-0027-normal,pair-0027,normal,One-Class SVM,0,0,0.1515423978793795
+3,pair-0027-anomalous,pair-0027,eval_backdoor,One-Class SVM,1,0,0.1515423978793795
+3,pair-0033-normal,pair-0033,normal,One-Class SVM,0,0,-0.0661794225326835
+3,pair-0033-anomalous,pair-0033,eval_backdoor,One-Class SVM,1,0,-0.0661794225326835
+3,pair-0038-normal,pair-0038,normal,One-Class SVM,0,0,-0.10103243868145051
+3,pair-0038-anomalous,pair-0038,eval_backdoor,One-Class SVM,1,0,-0.10103243868145051
+3,pair-0043-normal,pair-0043,normal,One-Class SVM,0,0,-0.02610017036061968
+3,pair-0043-anomalous,pair-0043,eval_backdoor,One-Class SVM,1,0,-0.02610017036061968
+3,pair-0048-normal,pair-0048,normal,One-Class SVM,0,0,-0.09382273196871921
+3,pair-0048-anomalous,pair-0048,eval_backdoor,One-Class SVM,1,0,-0.09382273196871921
+3,pair-0054-normal,pair-0054,normal,One-Class SVM,0,0,-0.07181818628988595
+3,pair-0054-anomalous,pair-0054,hardcoded_secret,One-Class SVM,1,0,-0.07181818628988595
+3,pair-0057-normal,pair-0057,normal,One-Class SVM,0,0,-0.0975347832690166
+3,pair-0057-anomalous,pair-0057,hardcoded_secret,One-Class SVM,1,0,-0.0975347832690166
+3,pair-0063-normal,pair-0063,normal,One-Class SVM,0,0,-0.08241684438051644
+3,pair-0063-anomalous,pair-0063,hardcoded_secret,One-Class SVM,1,0,-0.08241684438051644
+3,pair-0068-normal,pair-0068,normal,One-Class SVM,0,0,-0.07559288275487458
+3,pair-0068-anomalous,pair-0068,hardcoded_secret,One-Class SVM,1,0,-0.07559288275487458
+3,pair-0072-normal,pair-0072,normal,One-Class SVM,0,0,-0.06250563219850952
+3,pair-0072-anomalous,pair-0072,hardcoded_secret,One-Class SVM,1,0,-0.06250563219850952
+3,pair-0078-normal,pair-0078,normal,One-Class SVM,0,0,-0.10432766955105094
+3,pair-0078-anomalous,pair-0078,hardcoded_secret,One-Class SVM,1,0,-0.10432766955105094
+3,pair-0083-normal,pair-0083,normal,One-Class SVM,0,0,-0.12631042799270448
+3,pair-0083-anomalous,pair-0083,hardcoded_secret,One-Class SVM,1,0,-0.12631042799270448
+3,pair-0087-normal,pair-0087,normal,One-Class SVM,0,0,-0.06506077491074247
+3,pair-0087-anomalous,pair-0087,hardcoded_secret,One-Class SVM,1,0,-0.06506077491074247
+3,pair-0093-normal,pair-0093,normal,One-Class SVM,0,0,-0.0718080227123607
+3,pair-0093-anomalous,pair-0093,hardcoded_secret,One-Class SVM,1,0,-0.0718080227123607
+3,pair-0098-normal,pair-0098,normal,One-Class SVM,0,0,-0.07545736583776497
+3,pair-0098-anomalous,pair-0098,hardcoded_secret,One-Class SVM,1,0,-0.07545736583776497
+3,pair-0003-normal,pair-0003,normal,Local Outlier Factor,0,0,-5.341303338077839
+3,pair-0003-anomalous,pair-0003,eval_backdoor,Local Outlier Factor,1,0,-5.341303338077839
+3,pair-0008-normal,pair-0008,normal,Local Outlier Factor,0,0,-5.419844806397016
+3,pair-0008-anomalous,pair-0008,eval_backdoor,Local Outlier Factor,1,0,-5.419844806397016
+3,pair-0012-normal,pair-0012,normal,Local Outlier Factor,0,0,-5.209728368061188
+3,pair-0012-anomalous,pair-0012,eval_backdoor,Local Outlier Factor,1,0,-5.209728368061188
+3,pair-0018-normal,pair-0018,normal,Local Outlier Factor,0,0,-5.233754747221271
+3,pair-0018-anomalous,pair-0018,eval_backdoor,Local Outlier Factor,1,0,-5.233754747221271
+3,pair-0023-normal,pair-0023,normal,Local Outlier Factor,0,0,-5.642466071626658
+3,pair-0023-anomalous,pair-0023,eval_backdoor,Local Outlier Factor,1,0,-5.642466071626658
+3,pair-0027-normal,pair-0027,normal,Local Outlier Factor,0,0,-4.466291128828294
+3,pair-0027-anomalous,pair-0027,eval_backdoor,Local Outlier Factor,1,0,-4.466291128828294
+3,pair-0033-normal,pair-0033,normal,Local Outlier Factor,0,0,-5.645535831320633
+3,pair-0033-anomalous,pair-0033,eval_backdoor,Local Outlier Factor,1,0,-5.645535831320633
+3,pair-0038-normal,pair-0038,normal,Local Outlier Factor,0,0,-5.403867266542334
+3,pair-0038-anomalous,pair-0038,eval_backdoor,Local Outlier Factor,1,0,-5.403867266542334
+3,pair-0043-normal,pair-0043,normal,Local Outlier Factor,0,0,-4.787061412449687
+3,pair-0043-anomalous,pair-0043,eval_backdoor,Local Outlier Factor,1,0,-4.787061412449687
+3,pair-0048-normal,pair-0048,normal,Local Outlier Factor,0,0,-5.379797356123575
+3,pair-0048-anomalous,pair-0048,eval_backdoor,Local Outlier Factor,1,0,-5.379797356123575
+3,pair-0054-normal,pair-0054,normal,Local Outlier Factor,0,0,-5.633392165781363
+3,pair-0054-anomalous,pair-0054,hardcoded_secret,Local Outlier Factor,1,0,-5.633392165781363
+3,pair-0057-normal,pair-0057,normal,Local Outlier Factor,0,0,-5.4270064502689515
+3,pair-0057-anomalous,pair-0057,hardcoded_secret,Local Outlier Factor,1,0,-5.4270064502689515
+3,pair-0063-normal,pair-0063,normal,Local Outlier Factor,0,0,-5.558416498441656
+3,pair-0063-anomalous,pair-0063,hardcoded_secret,Local Outlier Factor,1,0,-5.558416498441656
+3,pair-0068-normal,pair-0068,normal,Local Outlier Factor,0,0,-5.416262678181315
+3,pair-0068-anomalous,pair-0068,hardcoded_secret,Local Outlier Factor,1,0,-5.416262678181315
+3,pair-0072-normal,pair-0072,normal,Local Outlier Factor,0,0,-5.542728069634354
+3,pair-0072-anomalous,pair-0072,hardcoded_secret,Local Outlier Factor,1,0,-5.542728069634354
+3,pair-0078-normal,pair-0078,normal,Local Outlier Factor,0,0,-5.597799207160503
+3,pair-0078-anomalous,pair-0078,hardcoded_secret,Local Outlier Factor,1,0,-5.597799207160503
+3,pair-0083-normal,pair-0083,normal,Local Outlier Factor,0,0,-5.430664067643944
+3,pair-0083-anomalous,pair-0083,hardcoded_secret,Local Outlier Factor,1,0,-5.430664067643944
+3,pair-0087-normal,pair-0087,normal,Local Outlier Factor,0,0,-5.65062435544688
+3,pair-0087-anomalous,pair-0087,hardcoded_secret,Local Outlier Factor,1,0,-5.65062435544688
+3,pair-0093-normal,pair-0093,normal,Local Outlier Factor,0,0,-5.668892659491301
+3,pair-0093-anomalous,pair-0093,hardcoded_secret,Local Outlier Factor,1,0,-5.668892659491301
+3,pair-0098-normal,pair-0098,normal,Local Outlier Factor,0,0,-5.362541950556596
+3,pair-0098-anomalous,pair-0098,hardcoded_secret,Local Outlier Factor,1,0,-5.362541950556596
+3,pair-0003-normal,pair-0003,normal,Hybrid,0,0,0.3633045699491741
+3,pair-0003-anomalous,pair-0003,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0008-normal,pair-0008,normal,Hybrid,0,0,0.09296691161107784
+3,pair-0008-anomalous,pair-0008,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0012-normal,pair-0012,normal,Hybrid,0,0,0.05313654121997623
+3,pair-0012-anomalous,pair-0012,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0018-normal,pair-0018,normal,Hybrid,0,0,0.19099008809877902
+3,pair-0018-anomalous,pair-0018,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0023-normal,pair-0023,normal,Hybrid,0,0,0.16193575304460975
+3,pair-0023-anomalous,pair-0023,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0027-normal,pair-0027,normal,Hybrid,0,0,0.5892080286119982
+3,pair-0027-anomalous,pair-0027,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0033-normal,pair-0033,normal,Hybrid,0,0,0.12591185022049425
+3,pair-0033-anomalous,pair-0033,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0038-normal,pair-0038,normal,Hybrid,0,0,0.12886344801742594
+3,pair-0038-anomalous,pair-0038,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0043-normal,pair-0043,normal,Hybrid,0,0,0.4692044824424469
+3,pair-0043-anomalous,pair-0043,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0048-normal,pair-0048,normal,Hybrid,0,0,0.21782300441942132
+3,pair-0048-anomalous,pair-0048,eval_backdoor,Hybrid,1,1,0.65
+3,pair-0054-normal,pair-0054,normal,Hybrid,0,0,0.055626438943444934
+3,pair-0054-anomalous,pair-0054,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0057-normal,pair-0057,normal,Hybrid,0,0,0.16500065209146725
+3,pair-0057-anomalous,pair-0057,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0063-normal,pair-0063,normal,Hybrid,0,0,0.24163679019634035
+3,pair-0063-anomalous,pair-0063,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0068-normal,pair-0068,normal,Hybrid,0,0,0.06135087734580513
+3,pair-0068-anomalous,pair-0068,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0072-normal,pair-0072,normal,Hybrid,0,0,0.4504474264487321
+3,pair-0072-anomalous,pair-0072,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0078-normal,pair-0078,normal,Hybrid,0,0,0.08050503055579591
+3,pair-0078-anomalous,pair-0078,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0083-normal,pair-0083,normal,Hybrid,0,0,0.31877470631041205
+3,pair-0083-anomalous,pair-0083,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0087-normal,pair-0087,normal,Hybrid,0,0,0.09985981313751997
+3,pair-0087-anomalous,pair-0087,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0093-normal,pair-0093,normal,Hybrid,0,0,0.13815883082902175
+3,pair-0093-anomalous,pair-0093,hardcoded_secret,Hybrid,1,1,0.65
+3,pair-0098-normal,pair-0098,normal,Hybrid,0,0,0.09059197612325168
+3,pair-0098-anomalous,pair-0098,hardcoded_secret,Hybrid,1,1,0.65
+4,pair-0002-normal,pair-0002,normal,Isolation Forest,0,0,-0.2254722263864849
+4,pair-0002-anomalous,pair-0002,eval_backdoor,Isolation Forest,1,0,-0.2254722263864849
+4,pair-0007-normal,pair-0007,normal,Isolation Forest,0,1,0.031112199177932287
+4,pair-0007-anomalous,pair-0007,eval_backdoor,Isolation Forest,1,1,0.031112199177932287
+4,pair-0013-normal,pair-0013,normal,Isolation Forest,0,0,-0.2703483917516214
+4,pair-0013-anomalous,pair-0013,eval_backdoor,Isolation Forest,1,0,-0.2703483917516214
+4,pair-0016-normal,pair-0016,normal,Isolation Forest,0,0,-0.24678599874911583
+4,pair-0016-anomalous,pair-0016,eval_backdoor,Isolation Forest,1,0,-0.24678599874911583
+4,pair-0021-normal,pair-0021,normal,Isolation Forest,0,1,-0.0065071793594558835
+4,pair-0021-anomalous,pair-0021,eval_backdoor,Isolation Forest,1,1,-0.0065071793594558835
+4,pair-0028-normal,pair-0028,normal,Isolation Forest,0,0,-0.23075052159957388
+4,pair-0028-anomalous,pair-0028,eval_backdoor,Isolation Forest,1,0,-0.23075052159957388
+4,pair-0031-normal,pair-0031,normal,Isolation Forest,0,0,-0.2096783820474461
+4,pair-0031-anomalous,pair-0031,eval_backdoor,Isolation Forest,1,0,-0.2096783820474461
+4,pair-0039-normal,pair-0039,normal,Isolation Forest,0,0,-0.29368038740566216
+4,pair-0039-anomalous,pair-0039,eval_backdoor,Isolation Forest,1,0,-0.29368038740566216
+4,pair-0041-normal,pair-0041,normal,Isolation Forest,0,0,-0.184209930500431
+4,pair-0041-anomalous,pair-0041,eval_backdoor,Isolation Forest,1,0,-0.184209930500431
+4,pair-0046-normal,pair-0046,normal,Isolation Forest,0,0,-0.3281289281615103
+4,pair-0046-anomalous,pair-0046,eval_backdoor,Isolation Forest,1,0,-0.3281289281615103
+4,pair-0052-normal,pair-0052,normal,Isolation Forest,0,0,-0.32424637058168504
+4,pair-0052-anomalous,pair-0052,hardcoded_secret,Isolation Forest,1,0,-0.32424637058168504
+4,pair-0058-normal,pair-0058,normal,Isolation Forest,0,1,0.12072953534303477
+4,pair-0058-anomalous,pair-0058,hardcoded_secret,Isolation Forest,1,1,0.12072953534303477
+4,pair-0061-normal,pair-0061,normal,Isolation Forest,0,0,-0.2851355822576184
+4,pair-0061-anomalous,pair-0061,hardcoded_secret,Isolation Forest,1,0,-0.2851355822576184
+4,pair-0066-normal,pair-0066,normal,Isolation Forest,0,0,-0.29242104053825263
+4,pair-0066-anomalous,pair-0066,hardcoded_secret,Isolation Forest,1,0,-0.29242104053825263
+4,pair-0073-normal,pair-0073,normal,Isolation Forest,0,0,-0.32755810652209977
+4,pair-0073-anomalous,pair-0073,hardcoded_secret,Isolation Forest,1,0,-0.32755810652209977
+4,pair-0076-normal,pair-0076,normal,Isolation Forest,0,0,-0.32423908812068186
+4,pair-0076-anomalous,pair-0076,hardcoded_secret,Isolation Forest,1,0,-0.32423908812068186
+4,pair-0081-normal,pair-0081,normal,Isolation Forest,0,0,-0.2024967093643486
+4,pair-0081-anomalous,pair-0081,hardcoded_secret,Isolation Forest,1,0,-0.2024967093643486
+4,pair-0088-normal,pair-0088,normal,Isolation Forest,0,0,-0.26992339143297994
+4,pair-0088-anomalous,pair-0088,hardcoded_secret,Isolation Forest,1,0,-0.26992339143297994
+4,pair-0091-normal,pair-0091,normal,Isolation Forest,0,0,-0.31678422383759935
+4,pair-0091-anomalous,pair-0091,hardcoded_secret,Isolation Forest,1,0,-0.31678422383759935
+4,pair-0096-normal,pair-0096,normal,Isolation Forest,0,0,-0.2669332491341
+4,pair-0096-anomalous,pair-0096,hardcoded_secret,Isolation Forest,1,0,-0.2669332491341
+4,pair-0002-normal,pair-0002,normal,Autoencoder,0,0,0.13859370030397122
+4,pair-0002-anomalous,pair-0002,eval_backdoor,Autoencoder,1,0,0.13859370030397122
+4,pair-0007-normal,pair-0007,normal,Autoencoder,0,1,6.55852025315656
+4,pair-0007-anomalous,pair-0007,eval_backdoor,Autoencoder,1,1,6.55852025315656
+4,pair-0013-normal,pair-0013,normal,Autoencoder,0,0,0.056363547638026264
+4,pair-0013-anomalous,pair-0013,eval_backdoor,Autoencoder,1,0,0.056363547638026264
+4,pair-0016-normal,pair-0016,normal,Autoencoder,0,0,0.28685668570355033
+4,pair-0016-anomalous,pair-0016,eval_backdoor,Autoencoder,1,0,0.28685668570355033
+4,pair-0021-normal,pair-0021,normal,Autoencoder,0,1,7.129631040148979
+4,pair-0021-anomalous,pair-0021,eval_backdoor,Autoencoder,1,1,7.129631040148979
+4,pair-0028-normal,pair-0028,normal,Autoencoder,0,0,0.12812615574769715
+4,pair-0028-anomalous,pair-0028,eval_backdoor,Autoencoder,1,0,0.12812615574769715
+4,pair-0031-normal,pair-0031,normal,Autoencoder,0,0,1.2188841862394821
+4,pair-0031-anomalous,pair-0031,eval_backdoor,Autoencoder,1,0,1.2188841862394821
+4,pair-0039-normal,pair-0039,normal,Autoencoder,0,0,0.016335841815035765
+4,pair-0039-anomalous,pair-0039,eval_backdoor,Autoencoder,1,0,0.016335841815035765
+4,pair-0041-normal,pair-0041,normal,Autoencoder,0,0,0.0840291206199639
+4,pair-0041-anomalous,pair-0041,eval_backdoor,Autoencoder,1,0,0.0840291206199639
+4,pair-0046-normal,pair-0046,normal,Autoencoder,0,0,0.006486765617777125
+4,pair-0046-anomalous,pair-0046,eval_backdoor,Autoencoder,1,0,0.006486765617777125
+4,pair-0052-normal,pair-0052,normal,Autoencoder,0,0,0.007135986340460595
+4,pair-0052-anomalous,pair-0052,hardcoded_secret,Autoencoder,1,0,0.007135986340460595
+4,pair-0058-normal,pair-0058,normal,Autoencoder,0,1,14.698078510048635
+4,pair-0058-anomalous,pair-0058,hardcoded_secret,Autoencoder,1,1,14.698078510048635
+4,pair-0061-normal,pair-0061,normal,Autoencoder,0,0,0.011871837676339493
+4,pair-0061-anomalous,pair-0061,hardcoded_secret,Autoencoder,1,0,0.011871837676339493
+4,pair-0066-normal,pair-0066,normal,Autoencoder,0,0,0.013814411686392991
+4,pair-0066-anomalous,pair-0066,hardcoded_secret,Autoencoder,1,0,0.013814411686392991
+4,pair-0073-normal,pair-0073,normal,Autoencoder,0,0,0.004592294696359172
+4,pair-0073-anomalous,pair-0073,hardcoded_secret,Autoencoder,1,0,0.004592294696359172
+4,pair-0076-normal,pair-0076,normal,Autoencoder,0,0,0.023515027173668927
+4,pair-0076-anomalous,pair-0076,hardcoded_secret,Autoencoder,1,0,0.023515027173668927
+4,pair-0081-normal,pair-0081,normal,Autoencoder,0,0,0.13462024847419557
+4,pair-0081-anomalous,pair-0081,hardcoded_secret,Autoencoder,1,0,0.13462024847419557
+4,pair-0088-normal,pair-0088,normal,Autoencoder,0,0,0.025813796972239247
+4,pair-0088-anomalous,pair-0088,hardcoded_secret,Autoencoder,1,0,0.025813796972239247
+4,pair-0091-normal,pair-0091,normal,Autoencoder,0,0,0.008997402139216144
+4,pair-0091-anomalous,pair-0091,hardcoded_secret,Autoencoder,1,0,0.008997402139216144
+4,pair-0096-normal,pair-0096,normal,Autoencoder,0,0,0.031577958575631185
+4,pair-0096-anomalous,pair-0096,hardcoded_secret,Autoencoder,1,0,0.031577958575631185
+4,pair-0002-normal,pair-0002,normal,One-Class SVM,0,0,-0.01833926636031602
+4,pair-0002-anomalous,pair-0002,eval_backdoor,One-Class SVM,1,0,-0.01833926636031602
+4,pair-0007-normal,pair-0007,normal,One-Class SVM,0,1,0.2522264235871318
+4,pair-0007-anomalous,pair-0007,eval_backdoor,One-Class SVM,1,1,0.2522264235871318
+4,pair-0013-normal,pair-0013,normal,One-Class SVM,0,0,-0.06116185731058038
+4,pair-0013-anomalous,pair-0013,eval_backdoor,One-Class SVM,1,0,-0.06116185731058038
+4,pair-0016-normal,pair-0016,normal,One-Class SVM,0,0,-0.11379452221601788
+4,pair-0016-anomalous,pair-0016,eval_backdoor,One-Class SVM,1,0,-0.11379452221601788
+4,pair-0021-normal,pair-0021,normal,One-Class SVM,0,0,0.22957814937453574
+4,pair-0021-anomalous,pair-0021,eval_backdoor,One-Class SVM,1,0,0.22957814937453574
+4,pair-0028-normal,pair-0028,normal,One-Class SVM,0,0,-0.0816001519217463
+4,pair-0028-anomalous,pair-0028,eval_backdoor,One-Class SVM,1,0,-0.0816001519217463
+4,pair-0031-normal,pair-0031,normal,One-Class SVM,0,0,-0.004333866739217873
+4,pair-0031-anomalous,pair-0031,eval_backdoor,One-Class SVM,1,0,-0.004333866739217873
+4,pair-0039-normal,pair-0039,normal,One-Class SVM,0,0,-0.08882045401973587
+4,pair-0039-anomalous,pair-0039,eval_backdoor,One-Class SVM,1,0,-0.08882045401973587
+4,pair-0041-normal,pair-0041,normal,One-Class SVM,0,0,-0.04955065720071655
+4,pair-0041-anomalous,pair-0041,eval_backdoor,One-Class SVM,1,0,-0.04955065720071655
+4,pair-0046-normal,pair-0046,normal,One-Class SVM,0,0,-0.07618806014501628
+4,pair-0046-anomalous,pair-0046,eval_backdoor,One-Class SVM,1,0,-0.07618806014501628
+4,pair-0052-normal,pair-0052,normal,One-Class SVM,0,0,-0.089994584115422
+4,pair-0052-anomalous,pair-0052,hardcoded_secret,One-Class SVM,1,0,-0.089994584115422
+4,pair-0058-normal,pair-0058,normal,One-Class SVM,0,1,0.2522301965047669
+4,pair-0058-anomalous,pair-0058,hardcoded_secret,One-Class SVM,1,1,0.2522301965047669
+4,pair-0061-normal,pair-0061,normal,One-Class SVM,0,0,-0.07118244136566837
+4,pair-0061-anomalous,pair-0061,hardcoded_secret,One-Class SVM,1,0,-0.07118244136566837
+4,pair-0066-normal,pair-0066,normal,One-Class SVM,0,0,-0.08145615356100272
+4,pair-0066-anomalous,pair-0066,hardcoded_secret,One-Class SVM,1,0,-0.08145615356100272
+4,pair-0073-normal,pair-0073,normal,One-Class SVM,0,0,-0.07946762922520473
+4,pair-0073-anomalous,pair-0073,hardcoded_secret,One-Class SVM,1,0,-0.07946762922520473
+4,pair-0076-normal,pair-0076,normal,One-Class SVM,0,0,-0.05915261690989848
+4,pair-0076-anomalous,pair-0076,hardcoded_secret,One-Class SVM,1,0,-0.05915261690989848
+4,pair-0081-normal,pair-0081,normal,One-Class SVM,0,0,-0.0322155385514003
+4,pair-0081-anomalous,pair-0081,hardcoded_secret,One-Class SVM,1,0,-0.0322155385514003
+4,pair-0088-normal,pair-0088,normal,One-Class SVM,0,0,-0.05596254325872957
+4,pair-0088-anomalous,pair-0088,hardcoded_secret,One-Class SVM,1,0,-0.05596254325872957
+4,pair-0091-normal,pair-0091,normal,One-Class SVM,0,0,-0.11013491320283053
+4,pair-0091-anomalous,pair-0091,hardcoded_secret,One-Class SVM,1,0,-0.11013491320283053
+4,pair-0096-normal,pair-0096,normal,One-Class SVM,0,0,-0.06614872999488797
+4,pair-0096-anomalous,pair-0096,hardcoded_secret,One-Class SVM,1,0,-0.06614872999488797
+4,pair-0002-normal,pair-0002,normal,Local Outlier Factor,0,0,-3.41690908733983
+4,pair-0002-anomalous,pair-0002,eval_backdoor,Local Outlier Factor,1,0,-3.41690908733983
+4,pair-0007-normal,pair-0007,normal,Local Outlier Factor,0,0,-2.551360144502528
+4,pair-0007-anomalous,pair-0007,eval_backdoor,Local Outlier Factor,1,0,-2.551360144502528
+4,pair-0013-normal,pair-0013,normal,Local Outlier Factor,0,0,-3.8262824901325994
+4,pair-0013-anomalous,pair-0013,eval_backdoor,Local Outlier Factor,1,0,-3.8262824901325994
+4,pair-0016-normal,pair-0016,normal,Local Outlier Factor,0,0,-3.6552502182549773
+4,pair-0016-anomalous,pair-0016,eval_backdoor,Local Outlier Factor,1,0,-3.6552502182549773
+4,pair-0021-normal,pair-0021,normal,Local Outlier Factor,0,0,-4.031116753619461
+4,pair-0021-anomalous,pair-0021,eval_backdoor,Local Outlier Factor,1,0,-4.031116753619461
+4,pair-0028-normal,pair-0028,normal,Local Outlier Factor,0,0,-3.6642978028907325
+4,pair-0028-anomalous,pair-0028,eval_backdoor,Local Outlier Factor,1,0,-3.6642978028907325
+4,pair-0031-normal,pair-0031,normal,Local Outlier Factor,0,0,-3.4632550660804213
+4,pair-0031-anomalous,pair-0031,eval_backdoor,Local Outlier Factor,1,0,-3.4632550660804213
+4,pair-0039-normal,pair-0039,normal,Local Outlier Factor,0,0,-4.235498543541165
+4,pair-0039-anomalous,pair-0039,eval_backdoor,Local Outlier Factor,1,0,-4.235498543541165
+4,pair-0041-normal,pair-0041,normal,Local Outlier Factor,0,0,-3.730110872174601
+4,pair-0041-anomalous,pair-0041,eval_backdoor,Local Outlier Factor,1,0,-3.730110872174601
+4,pair-0046-normal,pair-0046,normal,Local Outlier Factor,0,0,-4.188466335147525
+4,pair-0046-anomalous,pair-0046,eval_backdoor,Local Outlier Factor,1,0,-4.188466335147525
+4,pair-0052-normal,pair-0052,normal,Local Outlier Factor,0,0,-4.187272255240948
+4,pair-0052-anomalous,pair-0052,hardcoded_secret,Local Outlier Factor,1,0,-4.187272255240948
+4,pair-0058-normal,pair-0058,normal,Local Outlier Factor,0,0,-1.4257773593890999
+4,pair-0058-anomalous,pair-0058,hardcoded_secret,Local Outlier Factor,1,0,-1.4257773593890999
+4,pair-0061-normal,pair-0061,normal,Local Outlier Factor,0,0,-4.19035833438657
+4,pair-0061-anomalous,pair-0061,hardcoded_secret,Local Outlier Factor,1,0,-4.19035833438657
+4,pair-0066-normal,pair-0066,normal,Local Outlier Factor,0,0,-4.240666530985601
+4,pair-0066-anomalous,pair-0066,hardcoded_secret,Local Outlier Factor,1,0,-4.240666530985601
+4,pair-0073-normal,pair-0073,normal,Local Outlier Factor,0,0,-4.168457134150612
+4,pair-0073-anomalous,pair-0073,hardcoded_secret,Local Outlier Factor,1,0,-4.168457134150612
+4,pair-0076-normal,pair-0076,normal,Local Outlier Factor,0,0,-3.7342292555445327
+4,pair-0076-anomalous,pair-0076,hardcoded_secret,Local Outlier Factor,1,0,-3.7342292555445327
+4,pair-0081-normal,pair-0081,normal,Local Outlier Factor,0,0,-4.180891223495682
+4,pair-0081-anomalous,pair-0081,hardcoded_secret,Local Outlier Factor,1,0,-4.180891223495682
+4,pair-0088-normal,pair-0088,normal,Local Outlier Factor,0,0,-3.4611133566527537
+4,pair-0088-anomalous,pair-0088,hardcoded_secret,Local Outlier Factor,1,0,-3.4611133566527537
+4,pair-0091-normal,pair-0091,normal,Local Outlier Factor,0,0,-4.153604374780123
+4,pair-0091-anomalous,pair-0091,hardcoded_secret,Local Outlier Factor,1,0,-4.153604374780123
+4,pair-0096-normal,pair-0096,normal,Local Outlier Factor,0,0,-3.5319745146037906
+4,pair-0096-anomalous,pair-0096,hardcoded_secret,Local Outlier Factor,1,0,-3.5319745146037906
+4,pair-0002-normal,pair-0002,normal,Hybrid,0,0,0.2999747190059075
+4,pair-0002-anomalous,pair-0002,eval_backdoor,Hybrid,1,1,0.65
+4,pair-0007-normal,pair-0007,normal,Hybrid,0,1,0.9214167347254595
+4,pair-0007-anomalous,pair-0007,eval_backdoor,Hybrid,1,1,0.9214167347254595
+4,pair-0013-normal,pair-0013,normal,Hybrid,0,0,0.1919536573094398
+4,pair-0013-anomalous,pair-0013,eval_backdoor,Hybrid,1,1,0.65
+4,pair-0016-normal,pair-0016,normal,Hybrid,0,0,0.2514403123986708
+4,pair-0016-anomalous,pair-0016,eval_backdoor,Hybrid,1,1,0.65
+4,pair-0021-normal,pair-0021,normal,Hybrid,0,1,0.845068111180551
+4,pair-0021-anomalous,pair-0021,eval_backdoor,Hybrid,1,1,0.845068111180551
+4,pair-0028-normal,pair-0028,normal,Hybrid,0,0,0.28727604622395203
+4,pair-0028-anomalous,pair-0028,eval_backdoor,Hybrid,1,1,0.65
+4,pair-0031-normal,pair-0031,normal,Hybrid,0,0,0.3514190297322549
+4,pair-0031-anomalous,pair-0031,eval_backdoor,Hybrid,1,1,0.65
+4,pair-0039-normal,pair-0039,normal,Hybrid,0,0,0.13570245522129087
+4,pair-0039-anomalous,pair-0039,eval_backdoor,Hybrid,1,1,0.65
+4,pair-0041-normal,pair-0041,normal,Hybrid,0,0,0.3974768686571314
+4,pair-0041-anomalous,pair-0041,eval_backdoor,Hybrid,1,1,0.65
+4,pair-0046-normal,pair-0046,normal,Hybrid,0,0,0.053394688736347756
+4,pair-0046-anomalous,pair-0046,eval_backdoor,Hybrid,1,1,0.65
+4,pair-0052-normal,pair-0052,normal,Hybrid,0,0,0.06266447752094295
+4,pair-0052-anomalous,pair-0052,hardcoded_secret,Hybrid,1,1,0.65
+4,pair-0058-normal,pair-0058,normal,Hybrid,0,1,1.0
+4,pair-0058-anomalous,pair-0058,hardcoded_secret,Hybrid,1,1,1.0
+4,pair-0061-normal,pair-0061,normal,Hybrid,0,0,0.15600089506309278
+4,pair-0061-anomalous,pair-0061,hardcoded_secret,Hybrid,1,1,0.65
+4,pair-0066-normal,pair-0066,normal,Hybrid,0,0,0.13866279441714466
+4,pair-0066-anomalous,pair-0066,hardcoded_secret,Hybrid,1,1,0.65
+4,pair-0073-normal,pair-0073,normal,Hybrid,0,0,0.05472117916984649
+4,pair-0073-anomalous,pair-0073,hardcoded_secret,Hybrid,1,1,0.65
+4,pair-0076-normal,pair-0076,normal,Hybrid,0,0,0.06297884159490544
+4,pair-0076-anomalous,pair-0076,hardcoded_secret,Hybrid,1,1,0.65
+4,pair-0081-normal,pair-0081,normal,Hybrid,0,1,0.75
+4,pair-0081-anomalous,pair-0081,hardcoded_secret,Hybrid,1,1,0.75
+4,pair-0088-normal,pair-0088,normal,Hybrid,0,0,0.19248868747877354
+4,pair-0088-anomalous,pair-0088,hardcoded_secret,Hybrid,1,1,0.65
+4,pair-0091-normal,pair-0091,normal,Hybrid,0,0,0.08049096671404157
+4,pair-0091-anomalous,pair-0091,hardcoded_secret,Hybrid,1,0,0.08049096671404157
+4,pair-0096-normal,pair-0096,normal,Hybrid,0,0,0.19970534395977207
+4,pair-0096-anomalous,pair-0096,hardcoded_secret,Hybrid,1,0,0.19970534395977207
+5,pair-0004-normal,pair-0004,normal,Isolation Forest,0,0,-0.3192069590260009
+5,pair-0004-anomalous,pair-0004,eval_backdoor,Isolation Forest,1,0,-0.3192069590260009
+5,pair-0009-normal,pair-0009,normal,Isolation Forest,0,0,-0.14391429503915404
+5,pair-0009-anomalous,pair-0009,eval_backdoor,Isolation Forest,1,0,-0.14391429503915404
+5,pair-0014-normal,pair-0014,normal,Isolation Forest,0,0,-0.11637660069138778
+5,pair-0014-anomalous,pair-0014,eval_backdoor,Isolation Forest,1,0,-0.11637660069138778
+5,pair-0019-normal,pair-0019,normal,Isolation Forest,0,0,-0.2555282718161485
+5,pair-0019-anomalous,pair-0019,eval_backdoor,Isolation Forest,1,0,-0.2555282718161485
+5,pair-0024-normal,pair-0024,normal,Isolation Forest,0,0,-0.33034753192571403
+5,pair-0024-anomalous,pair-0024,eval_backdoor,Isolation Forest,1,0,-0.33034753192571403
+5,pair-0029-normal,pair-0029,normal,Isolation Forest,0,0,-0.28060571970258497
+5,pair-0029-anomalous,pair-0029,eval_backdoor,Isolation Forest,1,0,-0.28060571970258497
+5,pair-0034-normal,pair-0034,normal,Isolation Forest,0,0,-0.3035123818101295
+5,pair-0034-anomalous,pair-0034,eval_backdoor,Isolation Forest,1,0,-0.3035123818101295
+5,pair-0037-normal,pair-0037,normal,Isolation Forest,0,0,-0.3300802858682968
+5,pair-0037-anomalous,pair-0037,eval_backdoor,Isolation Forest,1,0,-0.3300802858682968
+5,pair-0044-normal,pair-0044,normal,Isolation Forest,0,0,-0.2651637408539334
+5,pair-0044-anomalous,pair-0044,eval_backdoor,Isolation Forest,1,0,-0.2651637408539334
+5,pair-0049-normal,pair-0049,normal,Isolation Forest,0,0,-0.33078488987422355
+5,pair-0049-anomalous,pair-0049,eval_backdoor,Isolation Forest,1,0,-0.33078488987422355
+5,pair-0053-normal,pair-0053,normal,Isolation Forest,0,0,-0.2959757161851898
+5,pair-0053-anomalous,pair-0053,hardcoded_secret,Isolation Forest,1,0,-0.2959757161851898
+5,pair-0059-normal,pair-0059,normal,Isolation Forest,0,0,-0.26117418042180124
+5,pair-0059-anomalous,pair-0059,hardcoded_secret,Isolation Forest,1,0,-0.26117418042180124
+5,pair-0064-normal,pair-0064,normal,Isolation Forest,0,0,-0.2821751782761942
+5,pair-0064-anomalous,pair-0064,hardcoded_secret,Isolation Forest,1,0,-0.2821751782761942
+5,pair-0069-normal,pair-0069,normal,Isolation Forest,0,0,-0.30369694991737917
+5,pair-0069-anomalous,pair-0069,hardcoded_secret,Isolation Forest,1,0,-0.30369694991737917
+5,pair-0074-normal,pair-0074,normal,Isolation Forest,0,0,-0.26913345255507143
+5,pair-0074-anomalous,pair-0074,hardcoded_secret,Isolation Forest,1,0,-0.26913345255507143
+5,pair-0079-normal,pair-0079,normal,Isolation Forest,0,0,-0.28932796494793833
+5,pair-0079-anomalous,pair-0079,hardcoded_secret,Isolation Forest,1,0,-0.28932796494793833
+5,pair-0084-normal,pair-0084,normal,Isolation Forest,0,0,-0.28916137673705
+5,pair-0084-anomalous,pair-0084,hardcoded_secret,Isolation Forest,1,0,-0.28916137673705
+5,pair-0089-normal,pair-0089,normal,Isolation Forest,0,0,-0.22112066195831892
+5,pair-0089-anomalous,pair-0089,hardcoded_secret,Isolation Forest,1,0,-0.22112066195831892
+5,pair-0094-normal,pair-0094,normal,Isolation Forest,0,0,-0.3175049827318933
+5,pair-0094-anomalous,pair-0094,hardcoded_secret,Isolation Forest,1,0,-0.3175049827318933
+5,pair-0099-normal,pair-0099,normal,Isolation Forest,0,0,-0.3162643135633202
+5,pair-0099-anomalous,pair-0099,hardcoded_secret,Isolation Forest,1,0,-0.3162643135633202
+5,pair-0004-normal,pair-0004,normal,Autoencoder,0,0,0.016039055729442232
+5,pair-0004-anomalous,pair-0004,eval_backdoor,Autoencoder,1,0,0.016039055729442232
+5,pair-0009-normal,pair-0009,normal,Autoencoder,0,0,0.7468955713405183
+5,pair-0009-anomalous,pair-0009,eval_backdoor,Autoencoder,1,0,0.7468955713405183
+5,pair-0014-normal,pair-0014,normal,Autoencoder,0,0,1.0891688632560212
+5,pair-0014-anomalous,pair-0014,eval_backdoor,Autoencoder,1,0,1.0891688632560212
+5,pair-0019-normal,pair-0019,normal,Autoencoder,0,0,0.09850795349392476
+5,pair-0019-anomalous,pair-0019,eval_backdoor,Autoencoder,1,0,0.09850795349392476
+5,pair-0024-normal,pair-0024,normal,Autoencoder,0,0,0.008891298237374645
+5,pair-0024-anomalous,pair-0024,eval_backdoor,Autoencoder,1,0,0.008891298237374645
+5,pair-0029-normal,pair-0029,normal,Autoencoder,0,0,0.13080354548032275
+5,pair-0029-anomalous,pair-0029,eval_backdoor,Autoencoder,1,0,0.13080354548032275
+5,pair-0034-normal,pair-0034,normal,Autoencoder,0,0,0.1279864751075117
+5,pair-0034-anomalous,pair-0034,eval_backdoor,Autoencoder,1,0,0.1279864751075117
+5,pair-0037-normal,pair-0037,normal,Autoencoder,0,0,0.00872865891449755
+5,pair-0037-anomalous,pair-0037,eval_backdoor,Autoencoder,1,0,0.00872865891449755
+5,pair-0044-normal,pair-0044,normal,Autoencoder,0,0,0.2661110141887193
+5,pair-0044-anomalous,pair-0044,eval_backdoor,Autoencoder,1,0,0.2661110141887193
+5,pair-0049-normal,pair-0049,normal,Autoencoder,0,0,0.010460017566359529
+5,pair-0049-anomalous,pair-0049,eval_backdoor,Autoencoder,1,0,0.010460017566359529
+5,pair-0053-normal,pair-0053,normal,Autoencoder,0,0,0.08726955441487494
+5,pair-0053-anomalous,pair-0053,hardcoded_secret,Autoencoder,1,0,0.08726955441487494
+5,pair-0059-normal,pair-0059,normal,Autoencoder,0,0,0.05626585857069424
+5,pair-0059-anomalous,pair-0059,hardcoded_secret,Autoencoder,1,0,0.05626585857069424
+5,pair-0064-normal,pair-0064,normal,Autoencoder,0,0,0.12675018316983713
+5,pair-0064-anomalous,pair-0064,hardcoded_secret,Autoencoder,1,0,0.12675018316983713
+5,pair-0069-normal,pair-0069,normal,Autoencoder,0,0,0.09566291173435934
+5,pair-0069-anomalous,pair-0069,hardcoded_secret,Autoencoder,1,0,0.09566291173435934
+5,pair-0074-normal,pair-0074,normal,Autoencoder,0,0,0.13736579505020555
+5,pair-0074-anomalous,pair-0074,hardcoded_secret,Autoencoder,1,0,0.13736579505020555
+5,pair-0079-normal,pair-0079,normal,Autoencoder,0,0,0.12865200218660186
+5,pair-0079-anomalous,pair-0079,hardcoded_secret,Autoencoder,1,0,0.12865200218660186
+5,pair-0084-normal,pair-0084,normal,Autoencoder,0,0,0.1263496188310125
+5,pair-0084-anomalous,pair-0084,hardcoded_secret,Autoencoder,1,0,0.1263496188310125
+5,pair-0089-normal,pair-0089,normal,Autoencoder,0,0,0.10916670294651601
+5,pair-0089-anomalous,pair-0089,hardcoded_secret,Autoencoder,1,0,0.10916670294651601
+5,pair-0094-normal,pair-0094,normal,Autoencoder,0,0,0.0359181335596975
+5,pair-0094-anomalous,pair-0094,hardcoded_secret,Autoencoder,1,0,0.0359181335596975
+5,pair-0099-normal,pair-0099,normal,Autoencoder,0,0,0.03089820166086881
+5,pair-0099-anomalous,pair-0099,hardcoded_secret,Autoencoder,1,0,0.03089820166086881
+5,pair-0004-normal,pair-0004,normal,One-Class SVM,0,0,-0.04586178584109052
+5,pair-0004-anomalous,pair-0004,eval_backdoor,One-Class SVM,1,0,-0.04586178584109052
+5,pair-0009-normal,pair-0009,normal,One-Class SVM,0,0,0.023086917495475867
+5,pair-0009-anomalous,pair-0009,eval_backdoor,One-Class SVM,1,0,0.023086917495475867
+5,pair-0014-normal,pair-0014,normal,One-Class SVM,0,0,0.04321963516698926
+5,pair-0014-anomalous,pair-0014,eval_backdoor,One-Class SVM,1,0,0.04321963516698926
+5,pair-0019-normal,pair-0019,normal,One-Class SVM,0,0,-0.05849298936382452
+5,pair-0019-anomalous,pair-0019,eval_backdoor,One-Class SVM,1,0,-0.05849298936382452
+5,pair-0024-normal,pair-0024,normal,One-Class SVM,0,0,-0.07138516740390916
+5,pair-0024-anomalous,pair-0024,eval_backdoor,One-Class SVM,1,0,-0.07138516740390916
+5,pair-0029-normal,pair-0029,normal,One-Class SVM,0,0,-0.09574074793578263
+5,pair-0029-anomalous,pair-0029,eval_backdoor,One-Class SVM,1,0,-0.09574074793578263
+5,pair-0034-normal,pair-0034,normal,One-Class SVM,0,0,-0.08098106676481936
+5,pair-0034-anomalous,pair-0034,eval_backdoor,One-Class SVM,1,0,-0.08098106676481936
+5,pair-0037-normal,pair-0037,normal,One-Class SVM,0,0,-0.04964680621193229
+5,pair-0037-anomalous,pair-0037,eval_backdoor,One-Class SVM,1,0,-0.04964680621193229
+5,pair-0044-normal,pair-0044,normal,One-Class SVM,0,0,-0.06421098925839941
+5,pair-0044-anomalous,pair-0044,eval_backdoor,One-Class SVM,1,0,-0.06421098925839941
+5,pair-0049-normal,pair-0049,normal,One-Class SVM,0,0,-0.061522957802825795
+5,pair-0049-anomalous,pair-0049,eval_backdoor,One-Class SVM,1,0,-0.061522957802825795
+5,pair-0053-normal,pair-0053,normal,One-Class SVM,0,0,-0.07696078513313337
+5,pair-0053-anomalous,pair-0053,hardcoded_secret,One-Class SVM,1,0,-0.07696078513313337
+5,pair-0059-normal,pair-0059,normal,One-Class SVM,0,0,-0.1340311550519902
+5,pair-0059-anomalous,pair-0059,hardcoded_secret,One-Class SVM,1,0,-0.1340311550519902
+5,pair-0064-normal,pair-0064,normal,One-Class SVM,0,0,-0.09448094839276683
+5,pair-0064-anomalous,pair-0064,hardcoded_secret,One-Class SVM,1,0,-0.09448094839276683
+5,pair-0069-normal,pair-0069,normal,One-Class SVM,0,0,-0.07285619950018424
+5,pair-0069-anomalous,pair-0069,hardcoded_secret,One-Class SVM,1,0,-0.07285619950018424
+5,pair-0074-normal,pair-0074,normal,One-Class SVM,0,0,-0.12623770245359606
+5,pair-0074-anomalous,pair-0074,hardcoded_secret,One-Class SVM,1,0,-0.12623770245359606
+5,pair-0079-normal,pair-0079,normal,One-Class SVM,0,0,-0.06917385298984347
+5,pair-0079-anomalous,pair-0079,hardcoded_secret,One-Class SVM,1,0,-0.06917385298984347
+5,pair-0084-normal,pair-0084,normal,One-Class SVM,0,0,-0.0456539731084713
+5,pair-0084-anomalous,pair-0084,hardcoded_secret,One-Class SVM,1,0,-0.0456539731084713
+5,pair-0089-normal,pair-0089,normal,One-Class SVM,0,0,-0.04646237129322167
+5,pair-0089-anomalous,pair-0089,hardcoded_secret,One-Class SVM,1,0,-0.04646237129322167
+5,pair-0094-normal,pair-0094,normal,One-Class SVM,0,0,-0.06612759824112563
+5,pair-0094-anomalous,pair-0094,hardcoded_secret,One-Class SVM,1,0,-0.06612759824112563
+5,pair-0099-normal,pair-0099,normal,One-Class SVM,0,0,-0.05343567870583926
+5,pair-0099-anomalous,pair-0099,hardcoded_secret,One-Class SVM,1,0,-0.05343567870583926
+5,pair-0004-normal,pair-0004,normal,Local Outlier Factor,0,0,-4.849797488483832
+5,pair-0004-anomalous,pair-0004,eval_backdoor,Local Outlier Factor,1,0,-4.849797488483832
+5,pair-0009-normal,pair-0009,normal,Local Outlier Factor,0,0,-4.784081675816294
+5,pair-0009-anomalous,pair-0009,eval_backdoor,Local Outlier Factor,1,0,-4.784081675816294
+5,pair-0014-normal,pair-0014,normal,Local Outlier Factor,0,0,-4.335719527429733
+5,pair-0014-anomalous,pair-0014,eval_backdoor,Local Outlier Factor,1,0,-4.335719527429733
+5,pair-0019-normal,pair-0019,normal,Local Outlier Factor,0,0,-4.693394276748392
+5,pair-0019-anomalous,pair-0019,eval_backdoor,Local Outlier Factor,1,0,-4.693394276748392
+5,pair-0024-normal,pair-0024,normal,Local Outlier Factor,0,0,-4.929305109488048
+5,pair-0024-anomalous,pair-0024,eval_backdoor,Local Outlier Factor,1,0,-4.929305109488048
+5,pair-0029-normal,pair-0029,normal,Local Outlier Factor,0,0,-4.526896468913457
+5,pair-0029-anomalous,pair-0029,eval_backdoor,Local Outlier Factor,1,0,-4.526896468913457
+5,pair-0034-normal,pair-0034,normal,Local Outlier Factor,0,0,-4.807985027626799
+5,pair-0034-anomalous,pair-0034,eval_backdoor,Local Outlier Factor,1,0,-4.807985027626799
+5,pair-0037-normal,pair-0037,normal,Local Outlier Factor,0,0,-4.913512325643293
+5,pair-0037-anomalous,pair-0037,eval_backdoor,Local Outlier Factor,1,0,-4.913512325643293
+5,pair-0044-normal,pair-0044,normal,Local Outlier Factor,0,0,-4.672805435900871
+5,pair-0044-anomalous,pair-0044,eval_backdoor,Local Outlier Factor,1,0,-4.672805435900871
+5,pair-0049-normal,pair-0049,normal,Local Outlier Factor,0,0,-4.928970907389662
+5,pair-0049-anomalous,pair-0049,eval_backdoor,Local Outlier Factor,1,0,-4.928970907389662
+5,pair-0053-normal,pair-0053,normal,Local Outlier Factor,0,0,-4.297208034848604
+5,pair-0053-anomalous,pair-0053,hardcoded_secret,Local Outlier Factor,1,0,-4.297208034848604
+5,pair-0059-normal,pair-0059,normal,Local Outlier Factor,0,0,-4.651335873339475
+5,pair-0059-anomalous,pair-0059,hardcoded_secret,Local Outlier Factor,1,0,-4.651335873339475
+5,pair-0064-normal,pair-0064,normal,Local Outlier Factor,0,0,-4.597152330092137
+5,pair-0064-anomalous,pair-0064,hardcoded_secret,Local Outlier Factor,1,0,-4.597152330092137
+5,pair-0069-normal,pair-0069,normal,Local Outlier Factor,0,0,-4.428171971009004
+5,pair-0069-anomalous,pair-0069,hardcoded_secret,Local Outlier Factor,1,0,-4.428171971009004
+5,pair-0074-normal,pair-0074,normal,Local Outlier Factor,0,0,-4.640988773527555
+5,pair-0074-anomalous,pair-0074,hardcoded_secret,Local Outlier Factor,1,0,-4.640988773527555
+5,pair-0079-normal,pair-0079,normal,Local Outlier Factor,0,0,-4.9629667118445875
+5,pair-0079-anomalous,pair-0079,hardcoded_secret,Local Outlier Factor,1,0,-4.9629667118445875
+5,pair-0084-normal,pair-0084,normal,Local Outlier Factor,0,0,-4.860557668550069
+5,pair-0084-anomalous,pair-0084,hardcoded_secret,Local Outlier Factor,1,0,-4.860557668550069
+5,pair-0089-normal,pair-0089,normal,Local Outlier Factor,0,0,-4.724037692616438
+5,pair-0089-anomalous,pair-0089,hardcoded_secret,Local Outlier Factor,1,0,-4.724037692616438
+5,pair-0094-normal,pair-0094,normal,Local Outlier Factor,0,0,-4.853112414493495
+5,pair-0094-anomalous,pair-0094,hardcoded_secret,Local Outlier Factor,1,0,-4.853112414493495
+5,pair-0099-normal,pair-0099,normal,Local Outlier Factor,0,0,-4.921157892584874
+5,pair-0099-anomalous,pair-0099,hardcoded_secret,Local Outlier Factor,1,0,-4.921157892584874
+5,pair-0004-normal,pair-0004,normal,Hybrid,0,0,0.07792991810333724
+5,pair-0004-anomalous,pair-0004,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0009-normal,pair-0009,normal,Hybrid,0,0,0.5286917289315077
+5,pair-0009-anomalous,pair-0009,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0014-normal,pair-0014,normal,Hybrid,0,0,0.6062391934928961
+5,pair-0014-anomalous,pair-0014,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0019-normal,pair-0019,normal,Hybrid,0,0,0.2318706043921113
+5,pair-0019-anomalous,pair-0019,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0024-normal,pair-0024,normal,Hybrid,0,0,0.051582028790167614
+5,pair-0024-anomalous,pair-0024,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0029-normal,pair-0029,normal,Hybrid,0,0,0.17874215412354064
+5,pair-0029-anomalous,pair-0029,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0034-normal,pair-0034,normal,Hybrid,0,0,0.1268647318200501
+5,pair-0034-anomalous,pair-0034,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0037-normal,pair-0037,normal,Hybrid,0,0,0.05217294615249244
+5,pair-0037-anomalous,pair-0037,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0044-normal,pair-0044,normal,Hybrid,0,0,0.22773187772868722
+5,pair-0044-anomalous,pair-0044,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0049-normal,pair-0049,normal,Hybrid,0,0,0.05077784395302114
+5,pair-0049-anomalous,pair-0049,eval_backdoor,Hybrid,1,1,0.65
+5,pair-0053-normal,pair-0053,normal,Hybrid,0,0,0.1391686388878419
+5,pair-0053-anomalous,pair-0053,hardcoded_secret,Hybrid,1,1,0.65
+5,pair-0059-normal,pair-0059,normal,Hybrid,0,0,0.21471556834097139
+5,pair-0059-anomalous,pair-0059,hardcoded_secret,Hybrid,1,1,0.65
+5,pair-0064-normal,pair-0064,normal,Hybrid,0,0,0.1747629609321913
+5,pair-0064-anomalous,pair-0064,hardcoded_secret,Hybrid,1,1,0.65
+5,pair-0069-normal,pair-0069,normal,Hybrid,0,0,0.1226724965793002
+5,pair-0069-anomalous,pair-0069,hardcoded_secret,Hybrid,1,1,0.65
+5,pair-0074-normal,pair-0074,normal,Hybrid,0,0,0.20525742807101185
+5,pair-0074-anomalous,pair-0074,hardcoded_secret,Hybrid,1,1,0.65
+5,pair-0079-normal,pair-0079,normal,Hybrid,0,0,0.15887180868480177
+5,pair-0079-anomalous,pair-0079,hardcoded_secret,Hybrid,1,1,0.65
+5,pair-0084-normal,pair-0084,normal,Hybrid,0,0,0.15898786472036278
+5,pair-0084-anomalous,pair-0084,hardcoded_secret,Hybrid,1,1,0.65
+5,pair-0089-normal,pair-0089,normal,Hybrid,0,0,0.31061535861386297
+5,pair-0089-anomalous,pair-0089,hardcoded_secret,Hybrid,1,1,0.65
+5,pair-0094-normal,pair-0094,normal,Hybrid,0,0,0.08422415932029184
+5,pair-0094-anomalous,pair-0094,hardcoded_secret,Hybrid,1,1,0.65
+5,pair-0099-normal,pair-0099,normal,Hybrid,0,0,0.08644603671395709
+5,pair-0099-anomalous,pair-0099,hardcoded_secret,Hybrid,1,0,0.08644603671395709
